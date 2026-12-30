@@ -1,0 +1,351 @@
+.home-container {
+  width: min(100% - 48px, var(--container-width));
+  margin: 0 auto;
+}
+
+.home-intro {
+  padding: 42px 0 48px;
+  background: #fff;
+}
+
+.home-intro .home-container {
+  max-width: 940px;
+  text-align: center;
+}
+
+.home-eyebrow {
+  margin: 0 0 14px;
+  color: #007f73;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.6;
+}
+
+.home-intro__text {
+  margin: 0;
+  color: #43514d;
+  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  line-height: 1.8;
+}
+
+.home-offers {
+  padding: 76px 0 82px;
+  background: #f5f8f6;
+}
+
+.home-section-heading {
+  max-width: 720px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.home-section-heading h2,
+.home-final-cta h2 {
+  margin: 0;
+  color: #202b28;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4.2vw, 3.35rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.home-section-heading > p:last-child {
+  margin: 14px 0 0;
+  color: #66736f;
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.home-offers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.home-offer-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 30px 26px 27px;
+  border: 1px solid #e1eae5;
+  border-radius: 9px;
+  background: #fff;
+  box-shadow: 0 12px 34px rgba(20, 55, 46, 0.045);
+}
+
+.home-offer-card__number {
+  display: inline-flex;
+  width: 42px;
+  height: 42px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 7px;
+  background: #e6f2ef;
+  color: #007f73;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.home-offer-card h3 {
+  margin: 0 0 12px;
+  color: #202b28;
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.home-offer-card__description {
+  margin: 0;
+  color: #586660;
+  font-size: 0.91rem;
+  line-height: 1.75;
+}
+
+.home-offer-card ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 22px 0 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.home-offer-card li {
+  position: relative;
+  padding-left: 19px;
+  color: #34443e;
+  font-size: 0.84rem;
+  line-height: 1.55;
+}
+
+.home-offer-card li::before {
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #007f73;
+  content: "";
+}
+
+.home-offer-card__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 17px;
+  color: #007f73;
+  font-size: 0.84rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.home-offer-card__link span {
+  transition: transform 0.2s ease;
+}
+
+.home-offer-card__link:hover span {
+  transform: translateX(4px);
+}
+
+.home-process {
+  padding: 78px 0 84px;
+  background: #fff;
+}
+
+.home-process__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+}
+
+.home-process-step {
+  padding: 8px 8px 8px 0;
+}
+
+.home-process-step__number {
+  display: block;
+  margin-bottom: 17px;
+  color: #007f73;
+  font-family: var(--font-heading);
+  font-size: 2.3rem;
+  font-weight: 800;
+  letter-spacing: -0.06em;
+}
+
+.home-process-step h3 {
+  margin: 0 0 9px;
+  color: #202b28;
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  font-weight: 800;
+}
+
+.home-process-step p {
+  max-width: 340px;
+  margin: 0;
+  color: #66736f;
+  font-size: 0.9rem;
+  line-height: 1.75;
+}
+
+.home-final-cta {
+  padding: 54px 0;
+  background: #005f56;
+  color: #fff;
+}
+
+.home-final-cta__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.home-final-cta .home-eyebrow {
+  color: #a8dad1;
+}
+
+.home-final-cta h2 {
+  color: #fff;
+  font-size: clamp(1.9rem, 3.5vw, 2.8rem);
+}
+
+.home-final-cta__inner > div > p:last-child {
+  margin: 12px 0 0;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+
+.home-final-cta__button {
+  display: inline-flex;
+  min-height: 54px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 0 23px;
+  border-radius: 5px;
+  background: #fff;
+  color: #005f56;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.home-final-cta__button:hover {
+  transform: translateY(-2px);
+  background: #e8f4f0;
+}
+
+@media (max-width: 900px) {
+  .home-offers__grid {
+    gap: 14px;
+  }
+
+  .home-offer-card {
+    padding: 25px 19px;
+  }
+
+  .home-process__grid {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .home-container {
+    width: calc(100% - 36px);
+  }
+
+  .home-intro {
+    padding: 32px 0 38px;
+  }
+
+  .home-intro__text {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .home-offers,
+  .home-process {
+    padding: 56px 0;
+  }
+
+  .home-section-heading {
+    margin-bottom: 27px;
+    text-align: left;
+  }
+
+  .home-section-heading h2 {
+    font-size: clamp(1.9rem, 8.5vw, 2.5rem);
+  }
+
+  .home-section-heading > p:last-child {
+    font-size: 0.9rem;
+  }
+
+  .home-offers__grid,
+  .home-process__grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .home-offer-card {
+    padding: 23px 21px;
+  }
+
+  .home-offer-card__number {
+    margin-bottom: 16px;
+  }
+
+  .home-offer-card ul {
+    margin: 17px 0 19px;
+  }
+
+  .home-process-step {
+    padding: 18px;
+    border: 1px solid #e5ece8;
+    border-radius: 8px;
+    background: #fbfcfb;
+  }
+
+  .home-process-step__number {
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+  }
+
+  .home-final-cta {
+    padding: 42px 0;
+  }
+
+  .home-final-cta__inner {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .home-final-cta h2 {
+    font-size: 2rem;
+  }
+
+  .home-final-cta__button {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-offer-card__link span,
+  .home-final-cta__button {
+    transition: none;
+  }
+}
