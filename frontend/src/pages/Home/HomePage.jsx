@@ -1,5 +1,4 @@
 import Hero from "../../components/Hero/Hero";
-import OnlinePotential from "../../components/OnlinePotential/OnlinePotential";
 import Services from "../../components/Services/Services";
 import GrowthResults from "../../components/GrowthResults/GrowthResults";
 import Portfolio from "../../components/Portfolio/Portfolio";
@@ -10,7 +9,6 @@ const HomePage = () => {
   return (
     <>
       <Hero />
-      <OnlinePotential />
       <Services />
       <GrowthResults />
       <Portfolio />
