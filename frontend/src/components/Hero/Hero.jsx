@@ -4,10 +4,7 @@ const Hero = () => {
   return (
     <section className="hero">
       <div className="hero__container container">
-
-        {/* LEFT SIDE */}
         <div className="hero__content">
-
           <div className="hero__eyebrow">
             <span>Digital Marketing</span>
             <span>/</span>
@@ -17,9 +14,7 @@ const Hero = () => {
           </div>
 
           <h1 className="hero__title">
-            We help
-            <br />
-            businesses
+            We help businesses
             <br />
             <span>grow and scale</span>
             <br />
@@ -27,55 +22,36 @@ const Hero = () => {
           </h1>
 
           <p className="hero__description">
-            Zidora Growth combines strategy, digital marketing, technology
-            and AI to help businesses attract customers, build better digital
-            experiences and grow with confidence.
+            Build a stronger online presence, attract more potential customers,
+            and turn more visits into enquiries with digital solutions designed
+            around your business goals.
           </p>
 
           <div className="hero__actions">
-            <a
-              href="/contact"
-              className="hero__button hero__button--primary"
-            >
-              <span>Let&apos;s Talk</span>
-              <span className="hero__button-arrow">→</span>
-            </a>
-
-            <a
-              href="/services/digital-marketing"
-              className="hero__button hero__button--secondary"
-            >
-              <span>Explore Services</span>
-              <span className="hero__button-arrow">→</span>
+            <a href="/contact" className="hero__button hero__button--primary">
+              <span>Book a free call</span>
+              <span className="hero__button-arrow" aria-hidden="true">→</span>
             </a>
           </div>
-
         </div>
 
-        {/* RIGHT SIDE — CIRCULAR 360-STYLE VISUAL */}
-        <div className="hero__visual">
-
+        <div className="hero__visual" aria-hidden="true">
           <div className="hero__circle">
-
             <div className="hero__circle-image">
               <img
                 src="/images/zidora-hero-circle.png"
-                alt="Professional working on a digital business strategy"
+                alt=""
+                fetchPriority="high"
               />
             </div>
-
             <span className="hero__dot hero__dot--top"></span>
             <span className="hero__dot hero__dot--left"></span>
             <span className="hero__dot hero__dot--right"></span>
-
             <span className="hero__ring hero__ring--top"></span>
             <span className="hero__ring hero__ring--bottom"></span>
             <span className="hero__ring hero__ring--right"></span>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );
