@@ -457,3 +457,45 @@
       linear-gradient(145deg, #EAF2EF 0%, #DDEFEA 100%);
   }
 }
+
+
+/* Keep the mobile first screen focused on the message and primary action. */
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 42px;
+    padding-bottom: 48px;
+  }
+
+  .hero__container {
+    gap: 0;
+  }
+
+  .hero__visual {
+    display: none;
+  }
+
+  .hero__actions {
+    margin-top: 25px;
+  }
+
+  .hero__button--primary {
+    width: 100%;
+    min-height: 56px;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero {
+    padding-top: 34px;
+    padding-bottom: 40px;
+  }
+
+  .hero__title {
+    font-size: clamp(2.65rem, 11.8vw, 3.4rem);
+    line-height: 1.02;
+  }
+
+  .hero__description {
+    margin-top: 19px;
+  }
+}
