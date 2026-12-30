@@ -127,7 +127,7 @@ const Navbar = () => {
             );
           })}
 
-          <Link className="navbar__direct-link" to="/our-work" onClick={closeMobileMenu}>Our Work</Link>
+          <Link className="navbar__direct-link" to="/#our-work" onClick={closeMobileMenu}>Our Work</Link>
           <Link className="navbar__direct-link" to="/about" onClick={closeMobileMenu}>About</Link>
           <Link className="navbar__direct-link" to="/blog" onClick={closeMobileMenu}>Blog</Link>
           <Link className="navbar__mobile-contact" to="/contact" onClick={closeMobileMenu}>Let&apos;s Talk <span aria-hidden="true">↗</span></Link>
