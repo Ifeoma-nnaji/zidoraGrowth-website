@@ -2,7 +2,7 @@ import "./Services.css";
 
 const highlights = [
   {
-    value: "04",
+    value: "06",
     label: "Core Service Areas",
     description: "Focused digital and technology services for growing businesses.",
   },
@@ -29,24 +29,25 @@ const serviceColumns = [
       number: "01",
       title: "Performance Marketing & Paid Media",
       description:
-        "Managing advertising campaigns across Facebook, Instagram, TikTok and Google with a focus on business results.",
-      subservices: [
-        {
-          title: "Conversion Rate Optimization",
-          description:
-            "Improving landing pages, forms and website journeys so that more visitors become paying customers and qualified leads.",
-          items: [],
-        },
-        {
-          title: "Tracking, Analytics & Reporting",
-          description:
-            "Measuring which campaigns generate calls, enquiries, bookings and purchases rather than simply counting clicks.",
-          items: [],
-        },
-      ],
+        "Managing advertising campaigns across Google, Facebook, Instagram and TikTok with a focus on business results.",
+      items: [],
     },
     {
       number: "02",
+      title: "Conversion Rate Optimization",
+      description:
+        "Improving landing pages, forms and website journeys so that more visitors become paying customers or qualified leads.",
+      items: [],
+    },
+    {
+      number: "03",
+      title: "Tracking, Analytics & Reporting",
+      description:
+        "Measuring which campaigns generate calls, enquiries, bookings and purchases rather than simply counting clicks.",
+      items: [],
+    },
+    {
+      number: "04",
       title: "Website Design, Development & Management",
       description:
         "From planning and building a new website to improving an existing one, we create clear, responsive website experiences that help businesses present themselves professionally and turn visitors into customers.",
@@ -112,10 +113,9 @@ const serviceColumns = [
     },
   ],
 ];
-
 const additionalServices = [
   {
-    number: "03",
+    number: "05",
     title: "AI & Business Automation",
     description:
       "Reduce repetitive work and explore smarter ways to manage customer interactions and business processes.",
@@ -129,7 +129,7 @@ const additionalServices = [
     ],
   },
   {
-    number: "04",
+    number: "06",
     title: "Tech & Software Engineering Coaching",
     description:
       "Learn to build real-world software projects, develop practical coding skills, and prepare for junior software development opportunities.",
@@ -209,7 +209,7 @@ const Services = () => {
           <p className="services__intro-description">
             We help startups, small businesses, and growing brands strengthen
             their digital presence through performance marketing, website
-            development, AI automation, and practical technology coaching.
+            development, conversion improvement, AI automation, and practical technology coaching.
           </p>
         </header>
 
