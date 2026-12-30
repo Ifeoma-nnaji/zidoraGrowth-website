@@ -223,7 +223,7 @@
     visibility: visible;
     pointer-events: auto;
   }
-  .navbar__dropdown--open { display: block; }
+  .navbar__dropdown--open { display: block; opacity: 1 !important; visibility: visible !important; pointer-events: auto !important; }
   .navbar__dropdown a { padding: 11px 13px; font-size: 14px; }
   .navbar__direct-link {
     display: flex;
