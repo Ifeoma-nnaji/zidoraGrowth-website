@@ -426,3 +426,72 @@
     transition: none;
   }
 }
+
+
+/* NESTED WEBSITE SERVICE DETAILS */
+.services__subservices {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.services__subservice {
+  overflow: hidden;
+  border: 1px solid rgba(0, 95, 86, 0.12);
+  border-radius: 5px;
+  background: rgba(0, 127, 115, 0.035);
+}
+
+.services__subservice summary {
+  display: flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 13px;
+  color: #292929;
+  cursor: pointer;
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.5;
+  list-style: none;
+}
+
+.services__subservice summary::-webkit-details-marker {
+  display: none;
+}
+
+.services__subservice-content {
+  padding: 0 13px 14px;
+}
+
+.services__subservice-content p {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+}
+
+.services__subservice-content ul {
+  gap: 6px;
+}
+
+.services__subservice-content li {
+  font-size: 0.79rem;
+}
+
+.services__subservice[open] > summary .services__accordion-icon {
+  transform: rotate(45deg);
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+@media (max-width: 600px) {
+  .services__subservice summary {
+    min-height: 46px;
+    padding: 10px 11px;
+    font-size: 0.82rem;
+  }
+
+  .services__subservice-content {
+    padding: 0 11px 13px;
+  }
+}
