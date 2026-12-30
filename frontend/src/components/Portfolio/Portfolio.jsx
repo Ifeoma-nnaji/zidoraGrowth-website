@@ -3,7 +3,7 @@ import "./Portfolio.css";
 
 const projects = [
   {
-    number: "",
+    number: "01",
     category: "Property Management Software",
     title: "RentDocs",
     description:
@@ -13,7 +13,7 @@ const projects = [
     actionLabel: "Watch Project Video",
   },
   {
-    number: "",
+    number: "02",
     category: "E-commerce Website",
     title: "Zidora Naturals",
     description:
@@ -23,13 +23,14 @@ const projects = [
     actionLabel: "Visit Live Website",
   },
   {
-    number: "",
+    number: "03",
     category: "Property Sales & Rentals",
     title: "Ocean Pyramids Properties & Rentals",
     description:
       "A property website concept for showcasing homes for sale, accommodation for rent, and property opportunities for people looking to buy, sell, or rent.",
-    type: "concept",
-    actionLabel: "Explore Project",
+    type: "website",
+    url: "https://oceanpyramidsproperties.com/",
+    actionLabel: "Visit Live Website",
   },
 ];
 
@@ -56,7 +57,7 @@ const Portfolio = () => {
 
         <div className="portfolio__list">
           {projects.map((project) => (
-            <article className="portfolio__item" key={project.number}>
+            <article className="portfolio__item" key={project.title}>
               <div className="portfolio__number">{project.number}</div>
 
               <div className="portfolio__content">
@@ -122,7 +123,7 @@ const Portfolio = () => {
                     href={project.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Visit the Zidora Naturals e-commerce website"
+                    aria-label={`Visit the ${project.title} website`}
                   >
                     <div className="portfolio__browser-bar">
                       <span />
@@ -130,9 +131,19 @@ const Portfolio = () => {
                       <span />
                     </div>
                     <div className="portfolio__preview-content portfolio__preview-content--shop">
-                      <span>ZIDORA NATURALS</span>
-                      <strong>Discover your natural wellness.</strong>
-                      <small>Explore the online store ↗</small>
+                      {project.title === "Zidora Naturals" ? (
+                        <>
+                          <span>ZIDORA NATURALS</span>
+                          <strong>Discover your natural wellness.</strong>
+                          <small>Explore the online store ↗</small>
+                        </>
+                      ) : (
+                        <>
+                          <span>OCEAN PYRAMIDS</span>
+                          <strong>Find a place to call home.</strong>
+                          <small>Property sales · Buying · Rentals ↗</small>
+                        </>
+                      )}
                     </div>
                   </a>
                 )}
