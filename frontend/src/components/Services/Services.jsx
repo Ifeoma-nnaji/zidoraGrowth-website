@@ -1,16 +1,15 @@
-
 import "./Services.css";
 
 const highlights = [
   {
-    value: "08",
-    label: "Digital Service Solutions",
-    description: "Eight essential services to strengthen your digital presence.",
+    value: "06",
+    label: "Core Service Areas",
+    description: "Focused digital and technology services for growing businesses.",
   },
   {
     value: "360°",
     label: "Digital Strategy",
-    description: "Marketing, technology, and business growth working together.",
+    description: "Marketing and technology working together to support growth.",
   },
   {
     value: "AI",
@@ -40,31 +39,71 @@ const serviceColumns = [
     },
     {
       number: "02",
-      title: "Cost Effective Website Design",
+      title: "Website Design, Development & Management",
       description:
-        "Get a professional, responsive website designed to showcase your business, connect with your audience, and support your budget.",
-      items: [
-        "Business Website Design",
-        "Responsive Web Design",
-        "Landing Pages",
-        "E-commerce Websites",
+        "From planning and building a new website to improving an existing one, we create clear, responsive website experiences that help businesses present themselves professionally and turn visitors into customers.",
+      subservices: [
+        {
+          title: "Business Website Design",
+          description:
+            "Professional websites that introduce your business, explain what you offer, and make it easy for customers to contact you.",
+          items: [
+            "Business and company websites",
+            "Page structure and navigation",
+            "Responsive layouts for mobile, tablet, and desktop",
+            "Contact and enquiry forms",
+          ],
+        },
+        {
+          title: "E-commerce Website Development",
+          description:
+            "Online stores that allow customers to browse products, learn about what you sell, and place orders.",
+          items: [
+            "Online store setup",
+            "Product and category pages",
+            "Shopping cart and checkout setup",
+            "Customer-friendly store navigation",
+          ],
+        },
+        {
+          title: "Landing Page Design",
+          description:
+            "Focused pages created around a specific offer, campaign, product, or service, with a clear next step for visitors.",
+          items: [
+            "Campaign and promotional landing pages",
+            "Clear calls to action",
+            "Lead and enquiry forms",
+            "Mobile-friendly page layouts",
+          ],
+        },
+        {
+          title: "Website Redesign & Revamp",
+          description:
+            "Give an existing website a more modern look and a clearer customer journey, with improvements focused on usability and conversions.",
+          items: [
+            "Visual and layout improvements",
+            "Navigation and user experience updates",
+            "Mobile responsiveness improvements",
+            "Clearer page messaging and calls to action",
+          ],
+        },
+        {
+          title: "Website Content Development",
+          description:
+            "Plan and create the words and page content your website needs to communicate clearly, build trust, and help visitors understand your business.",
+          items: [
+            "Homepage content",
+            "About Us and company profile content",
+            "Service and product descriptions",
+            "Website copywriting and calls to action",
+            "SEO-friendly website content",
+            "Landing page copy",
+          ],
+        },
       ],
     },
     {
       number: "03",
-      title: "Social Media Marketing (SMO)",
-      description:
-        "Strengthen your brand presence and connect with your audience through strategic social media optimization and marketing.",
-      items: [
-        "Facebook Marketing",
-        "Instagram Marketing",
-        "LinkedIn Marketing",
-        "Pinterest Marketing",
-        "X/Twitter Marketing",
-      ],
-    },
-    {
-      number: "04",
       title: "Google Display Network Ads",
       description:
         "Build brand awareness and reach relevant audiences across websites and apps through Google Display advertising.",
@@ -78,19 +117,7 @@ const serviceColumns = [
   ],
   [
     {
-      number: "05",
-      title: "Conversion Driven Website Redesign/Revamp",
-      description:
-        "Improve your existing website's appearance, user experience, messaging, and conversion journey to better support your business goals.",
-      items: [
-        "Website Layout Improvements",
-        "User Experience Enhancements",
-        "Conversion-Focused Pages",
-        "Mobile Responsiveness",
-      ],
-    },
-    {
-      number: "06",
+      number: "04",
       title: "Search Engine Optimization (SEO)",
       description:
         "Improve your website's visibility in search engines and help potential customers discover your business organically.",
@@ -101,36 +128,12 @@ const serviceColumns = [
         "Content Optimization",
       ],
     },
-    {
-      number: "07",
-      title: "Website Maintenance Solution",
-      description:
-        "Keep your website updated, functional, and supported as your business and digital needs evolve.",
-      items: [
-        "Website Updates",
-        "Bug Fixes",
-        "Performance Checks",
-        "Routine Maintenance",
-      ],
-    },
-    {
-      number: "08",
-      title: "Website Content Development",
-      description:
-        "Create useful, engaging website content that communicates your value, answers customer questions, and supports your marketing goals.",
-      items: [
-        "Website Copywriting",
-        "Service Page Content",
-        "SEO-Friendly Content",
-        "Landing Page Copy",
-      ],
-    },
   ],
 ];
 
 const additionalServices = [
   {
-    number: "09",
+    number: "05",
     title: "AI & Business Automation",
     description:
       "Reduce repetitive work and explore smarter ways to manage customer interactions and business processes.",
@@ -144,7 +147,7 @@ const additionalServices = [
     ],
   },
   {
-    number: "10",
+    number: "06",
     title: "Tech & Software Engineering Coaching",
     description:
       "Learn to build real-world software projects, develop practical coding skills, and prepare for junior software development opportunities.",
@@ -166,9 +169,7 @@ const ServiceAccordion = ({ service }) => (
   <details className="services__accordion">
     <summary>
       <span className="services__accordion-number">{service.number}</span>
-
       <span className="services__accordion-title">{service.title}</span>
-
       <span className="services__accordion-icon" aria-hidden="true">
         +
       </span>
@@ -177,11 +178,34 @@ const ServiceAccordion = ({ service }) => (
     <div className="services__accordion-content">
       <p>{service.description}</p>
 
-      <ul>
-        {service.items.map((item) => (
-          <li key={item}>{item}</li>
-        ))}
-      </ul>
+      {service.subservices ? (
+        <div className="services__subservices">
+          {service.subservices.map((subservice) => (
+            <details className="services__subservice" key={subservice.title}>
+              <summary>
+                <span>{subservice.title}</span>
+                <span className="services__accordion-icon" aria-hidden="true">
+                  +
+                </span>
+              </summary>
+              <div className="services__subservice-content">
+                <p>{subservice.description}</p>
+                <ul>
+                  {subservice.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </details>
+          ))}
+        </div>
+      ) : (
+        <ul>
+          {service.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      )}
     </div>
   </details>
 );
@@ -201,8 +225,7 @@ const Services = () => {
           <p className="services__intro-description">
             We help startups, small businesses, and growing brands strengthen
             their digital presence through digital marketing, website
-            development, social media, AI automation, and practical technology
-            coaching.
+            development, AI automation, and practical technology coaching.
           </p>
         </header>
 
