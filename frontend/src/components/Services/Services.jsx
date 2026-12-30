@@ -2,7 +2,7 @@ import "./Services.css";
 
 const highlights = [
   {
-    value: "06",
+    value: "04",
     label: "Core Service Areas",
     description: "Focused digital and technology services for growing businesses.",
   },
@@ -27,14 +27,22 @@ const serviceColumns = [
   [
     {
       number: "01",
-      title: "Search Engine Marketing (SEM)",
+      title: "Performance Marketing & Paid Media",
       description:
-        "Reach potential customers through targeted search engine marketing campaigns designed around your business goals.",
-      items: [
-        "Google Search Ads",
-        "Paid Search Campaigns",
-        "Keyword Targeting",
-        "Campaign Optimization",
+        "Managing advertising campaigns across Facebook, Instagram, TikTok and Google with a focus on business results.",
+      subservices: [
+        {
+          title: "Conversion Rate Optimization",
+          description:
+            "Improving landing pages, forms and website journeys so that more visitors become paying customers and qualified leads.",
+          items: [],
+        },
+        {
+          title: "Tracking, Analytics & Reporting",
+          description:
+            "Measuring which campaigns generate calls, enquiries, bookings and purchases rather than simply counting clicks.",
+          items: [],
+        },
       ],
     },
     {
@@ -102,38 +110,12 @@ const serviceColumns = [
         },
       ],
     },
-    {
-      number: "03",
-      title: "Google Display Network Ads",
-      description:
-        "Build brand awareness and reach relevant audiences across websites and apps through Google Display advertising.",
-      items: [
-        "Display Ad Campaigns",
-        "Audience Targeting",
-        "Remarketing Campaigns",
-        "Ad Performance Monitoring",
-      ],
-    },
-  ],
-  [
-    {
-      number: "04",
-      title: "Search Engine Optimization (SEO)",
-      description:
-        "Improve your website's visibility in search engines and help potential customers discover your business organically.",
-      items: [
-        "On-Page SEO",
-        "Technical SEO",
-        "Keyword Research",
-        "Content Optimization",
-      ],
-    },
   ],
 ];
 
 const additionalServices = [
   {
-    number: "05",
+    number: "03",
     title: "AI & Business Automation",
     description:
       "Reduce repetitive work and explore smarter ways to manage customer interactions and business processes.",
@@ -147,7 +129,7 @@ const additionalServices = [
     ],
   },
   {
-    number: "06",
+    number: "04",
     title: "Tech & Software Engineering Coaching",
     description:
       "Learn to build real-world software projects, develop practical coding skills, and prepare for junior software development opportunities.",
@@ -190,11 +172,13 @@ const ServiceAccordion = ({ service }) => (
               </summary>
               <div className="services__subservice-content">
                 <p>{subservice.description}</p>
-                <ul>
-                  {subservice.items.map((item) => (
-                    <li key={item}>{item}</li>
-                  ))}
-                </ul>
+                {subservice.items.length > 0 && (
+                  <ul>
+                    {subservice.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                )}
               </div>
             </details>
           ))}
@@ -224,7 +208,7 @@ const Services = () => {
 
           <p className="services__intro-description">
             We help startups, small businesses, and growing brands strengthen
-            their digital presence through digital marketing, website
+            their digital presence through performance marketing, website
             development, AI automation, and practical technology coaching.
           </p>
         </header>
