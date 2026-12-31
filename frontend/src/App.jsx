@@ -11,7 +11,7 @@ import BlogPage from "./pages/Blog/BlogPage";
 import DigitalMarketingPage from "./pages/Services/DigitalMarketingPage";
 import SalesLeadsPage from "./pages/Services/SalesLeadsPage";
 import WebDigitalPage from "./pages/Services/WebDigitalPage";
-import AIAutomationPage from "./pages/Services/AIAutomationPage";
+import UGCCreativePage from "./pages/Services/UGCCreativePage";
 import TechCoachingPage from "./pages/Services/TechCoachingPage";
 import ServiceDetailPage from "./pages/Services/ServiceDetailPage";
 
@@ -42,11 +42,14 @@ const serviceDetailRoutes = [
   "/services/web-digital/ecommerce",
   "/services/web-digital/website-maintenance",
 
-  // AI & Automation
-  "/services/ai-automation/customer-support-bots",
-  "/services/ai-automation/email-reply",
-  "/services/ai-automation/report-generation",
-  "/services/ai-automation/whatsapp",
+  // UGC & Ad Creative Production
+  "/services/ugc-creative/ugc-video-ads",
+  "/services/ugc-creative/ai-creative-production",
+  "/services/ugc-creative/ad-graphic-design",
+  "/services/ugc-creative/product-demo-videos",
+  "/services/ugc-creative/testimonial-ads",
+  "/services/ugc-creative/short-form-video-ads",
+  "/services/ugc-creative/creative-editing",
 
   // Tech Coaching
   "/services/tech-coaching/learn-to-code",
@@ -85,8 +88,12 @@ const App = () => {
           />
 
           <Route
+            path="/services/ugc-creative"
+            element={<UGCCreativePage />}
+          />
+          <Route
             path="/services/ai-automation"
-            element={<AIAutomationPage />}
+            element={<Navigate to="/services/ugc-creative" replace />}
           />
 
           <Route
