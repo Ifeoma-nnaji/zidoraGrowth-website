@@ -32,7 +32,7 @@ const serviceGroups = [
     ],
   },
   {
-    label: "Web & Digital",
+    label: "Website Design",
     href: "/services/web-digital",
     links: [
       ["Website Design", "/services/web-digital/website-design"],
