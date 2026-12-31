@@ -42,13 +42,16 @@ const serviceGroups = [
     ],
   },
   {
-    label: "AI & Automation",
-    href: "/services/ai-automation",
+    label: "UGC & Ad Creative",
+    href: "/services/ugc-creative",
     links: [
-      ["Customer Support Bots", "/services/ai-automation/customer-support-bots"],
-      ["Email Reply Automation", "/services/ai-automation/email-reply"],
-      ["Report Generation", "/services/ai-automation/report-generation"],
-      ["WhatsApp Automation", "/services/ai-automation/whatsapp"],
+      ["UGC Video Ads", "/services/ugc-creative/ugc-video-ads"],
+      ["AI-Powered Creative Production", "/services/ugc-creative/ai-creative-production"],
+      ["Ad Graphic Design", "/services/ugc-creative/ad-graphic-design"],
+      ["Product Demo Videos", "/services/ugc-creative/product-demo-videos"],
+      ["Testimonial-Style Ad Creatives", "/services/ugc-creative/testimonial-ads"],
+      ["Short-Form Video Ads", "/services/ugc-creative/short-form-video-ads"],
+      ["Creative Editing & Variations", "/services/ugc-creative/creative-editing"],
     ],
   },
   {
