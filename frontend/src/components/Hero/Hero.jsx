@@ -6,7 +6,7 @@ const Hero = () => {
       <div className="hero__container container">
         <div className="hero__content">
           <p className="hero__eyebrow">
-            DIGITAL STRATEGY <span>·</span> WEBSITE DESIGN <span>·</span> GROWTH
+            DIGITAL MARKETING <span>·</span> WEBSITE DESIGN <span>·</span> UGC <span>·</span> SALES &amp; LEADS
           </p>
           <h1 className="hero__title">
             We help businesses
@@ -25,6 +25,9 @@ const Hero = () => {
               <span>Book a free call</span>
               <span className="hero__button-arrow" aria-hidden="true">→</span>
             </a>
+            <a href="https://wa.me/447472367012" className="hero__text-link" target="_blank" rel="noopener noreferrer">
+              WhatsApp us <span aria-hidden="true">↗</span>
+            </a>
             <a href="/#our-work" className="hero__text-link">
               See our work <span aria-hidden="true">↗</span>
             </a>
@@ -37,10 +40,6 @@ const Hero = () => {
             alt="Black woman working on a laptop in a bright, modern workspace"
             fetchPriority="high"
           />
-          <div className="hero__photo-caption">
-            <span className="hero__caption-mark" aria-hidden="true">✳</span>
-            <span>Thoughtful digital solutions. Real business growth.</span>
-          </div>
         </div>
       </div>
     </section>
