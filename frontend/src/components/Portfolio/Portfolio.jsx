@@ -36,6 +36,38 @@ const projects = [
   },
 ];
 
+
+const experienceCards = [
+  {
+    number: "01",
+    title: "A website that works for your business.",
+    text: "A clear digital presence, thoughtful design, and a straightforward journey that helps visitors understand what you offer and how to take the next step.",
+    tone: "dark",
+    label: "WEBSITE DESIGN",
+  },
+  {
+    number: "02",
+    title: "Technology built around real needs.",
+    text: "Practical digital tools designed to bring important information, everyday tasks, and useful features together in one accessible experience.",
+    tone: "image",
+    label: "WEB APPLICATIONS",
+  },
+  {
+    number: "03",
+    title: "A store that makes browsing easier.",
+    text: "A considered e-commerce experience that helps customers explore products, understand the offer, and move naturally toward making an enquiry or purchase.",
+    tone: "light",
+    label: "E-COMMERCE",
+  },
+  {
+    number: "04",
+    title: "A partner focused on your next step.",
+    text: "From the first conversation to launch, the aim is to understand your goals, communicate clearly, and build a solution that supports your business.",
+    tone: "green",
+    label: "OUR APPROACH",
+  },
+];
+
 const Portfolio = () => {
   return (
     <section className="portfolio" id="our-work">
