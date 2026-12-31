@@ -7,12 +7,10 @@ const projects = [
     title: "RentDocs",
     description:
       "A completed property management application built to help landlords manage properties, tenants, rent records, and essential rental activities in one place.",
-    url: "https://rentdocs-wq3n.vercel.app",
+    url: "https://rentdocs-wq3n.vercel.app/",
+    image: "/images/portfolio/rentdocs-homepage.jpg",
+    imageAlt: "Screenshot of the RentDocs live application homepage",
     actionLabel: "View Live Project",
-    previewLabel: "RENTDOCS",
-    previewTitle: "Property management, made easier.",
-    previewDetail: "Explore the completed RentDocs application",
-    previewClass: "portfolio__preview--rentdocs",
   },
   {
     number: "02",
@@ -21,11 +19,9 @@ const projects = [
     description:
       "An online wellness store created to help customers discover and shop natural wellness products through a dedicated e-commerce experience.",
     url: "https://zidora-frontend.vercel.app/",
+    image: "/images/portfolio/zidora-naturals-homepage.jpg",
+    imageAlt: "Screenshot of the Zidora Naturals live online store homepage",
     actionLabel: "Visit Live Website",
-    previewLabel: "ZIDORA NATURALS",
-    previewTitle: "Discover your natural wellness.",
-    previewDetail: "Explore the online store",
-    previewClass: "portfolio__preview--naturals",
   },
   {
     number: "03",
@@ -34,11 +30,9 @@ const projects = [
     description:
       "A property website showcasing homes and accommodation, helping people explore property sales, purchases, and rental opportunities.",
     url: "https://www.oceanpyramidproperties.com/",
+    image: "/images/portfolio/ocean-pyramid-homepage.jpg",
+    imageAlt: "Screenshot of the Ocean Pyramid Properties live homepage",
     actionLabel: "Visit Live Website",
-    previewLabel: "OCEAN PYRAMIDS",
-    previewTitle: "Find a place to call home.",
-    previewDetail: "Explore property sales and rentals",
-    previewClass: "portfolio__preview--ocean",
   },
 ];
 
@@ -70,11 +64,12 @@ const Portfolio = () => {
                 rel="noopener noreferrer"
                 aria-label={`Open the live ${project.title} project`}
               >
-                <div className={`portfolio__preview ${project.previewClass}`}>
-                  <span className="portfolio__preview-brand">{project.previewLabel}</span>
-                  <strong>{project.previewTitle}</strong>
-                  <span className="portfolio__preview-detail">{project.previewDetail} ↗</span>
-                </div>
+                <img
+                  className="portfolio__screenshot"
+                  src={project.image}
+                  alt={project.imageAlt}
+                  loading="lazy"
+                />
               </a>
 
               <div className="portfolio__content">
