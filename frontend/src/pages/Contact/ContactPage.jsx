@@ -2,7 +2,7 @@
 import { useState } from "react";
 import "./ContactPage.css";
 
-const API_URL = "http://localhost:3000/api/contact-messages";
+const API_URL = "https://zidoragrowth-website-production.up.railway.app/api/contact-messages";
 
 const services = [
   "Digital Marketing",
