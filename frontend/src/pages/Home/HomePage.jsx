@@ -1,4 +1,5 @@
 import Hero from "../../components/Hero/Hero";
+import Portfolio from "../../components/Portfolio/Portfolio";
 import "./HomePage.css";
 
 const offers = [
@@ -113,6 +114,9 @@ const HomePage = () => {
           </div>
         </div>
       </section>
+
+      {/* Keep the portfolio on the homepage so the Our Work navigation link has a real destination. */}
+      <Portfolio />
 
       <section className="home-final-cta">
         <div className="home-container home-final-cta__inner">
