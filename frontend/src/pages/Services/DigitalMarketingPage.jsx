@@ -6,258 +6,191 @@ const DigitalMarketingPage = () => {
       number: "01",
       title: "Google Ads",
       description:
-        "Reach customers who are actively searching for your products or services with targeted Google Ads campaigns built around your business goals.",
-      link: "/services/digital-marketing/google-ads",
+        "Reach people actively searching for your products or services with carefully structured search, display, and campaign strategies.",
     },
     {
       number: "02",
-      title: "Facebook & Instagram Ads",
+      title: "Meta Ads",
       description:
-        "Reach the right audience across Facebook and Instagram with targeted campaigns designed to generate awareness, leads, enquiries, and sales.",
-      link: "/services/digital-marketing/facebook-instagram-ads",
+        "Connect with potential customers across Facebook and Instagram through audience-led campaigns built to generate awareness, leads, and sales.",
     },
     {
       number: "03",
       title: "TikTok Ads",
       description:
-        "Put your brand in front of a highly engaged audience with creative TikTok advertising campaigns designed to capture attention and drive action.",
-      link: "/services/digital-marketing/tiktok-ads",
+        "Put your business in front of engaged audiences with short-form video advertising designed to capture attention and encourage action.",
     },
     {
       number: "04",
-      title: "Email Marketing",
+      title: "LinkedIn Ads",
       description:
-        "Turn your email list into a powerful growth channel with strategic campaigns, automated follow-ups, customer communication, and conversion-focused messaging.",
-      link: "/services/digital-marketing/email-marketing",
+        "Reach relevant professionals, decision-makers, and business audiences with targeted campaigns that support your B2B goals.",
     },
     {
       number: "05",
-      title: "Funnels & Lead Generation",
+      title: "Campaign Management",
       description:
-        "Build customer journeys that attract prospects, capture leads, nurture relationships, and move potential customers toward taking action.",
-      link: "/services/digital-marketing/funnels-lead-generation",
+        "Plan, launch, manage, and optimize your advertising campaigns so each activity supports a clear business objective.",
     },
     {
       number: "06",
-      title: "Copywriting & Ad Writing",
+      title: "Creative Testing",
       description:
-        "Create persuasive marketing messages, ad copy, landing page copy, and campaigns that communicate your value clearly and encourage customers to take action.",
-      link: "/services/digital-marketing/copywriting",
+        "Test different messages, visuals, formats, and audience approaches to understand what captures attention and performs best.",
+    },
+    {
+      number: "07",
+      title: "Performance Reporting",
+      description:
+        "Understand how your campaigns are performing through clear reporting on results, opportunities, and next steps.",
+    },
+    {
+      number: "08",
+      title: "Conversion Tracking",
+      description:
+        "Measure meaningful actions such as enquiries, purchases, and sign-ups to make better-informed marketing decisions.",
     },
   ];
 
   return (
     <main className="digital-marketing-page">
-      {/* HERO */}
       <section className="digital-marketing-hero">
+        <div className="digital-marketing-hero__overlay" />
         <div className="container digital-marketing-hero__container">
           <div className="digital-marketing-hero__content">
             <p className="digital-marketing-hero__label">
-              DIGITAL MARKETING
+              PERFORMANCE-LED DIGITAL MARKETING
             </p>
-
             <h1>
-              Get discovered.
-              <br />
-              <span>Get the right customers.</span>
+              Marketing that moves your business <span>forward.</span>
             </h1>
-
             <p className="digital-marketing-hero__description">
-              We help businesses attract the right audience, generate quality
-              leads, and turn digital marketing into measurable business
-              growth.
+              We plan, manage, and optimize advertising campaigns that help
+              businesses reach the right people, generate quality leads, and
+              make every marketing decision count.
             </p>
-
             <div className="digital-marketing-hero__actions">
               <a
                 href="/contact"
                 className="digital-marketing-page__button digital-marketing-page__button--primary"
               >
-                Start a Project
-                <span>→</span>
+                Let&apos;s talk about growth <span>↗</span>
               </a>
-
               <a
                 href="#digital-marketing-services"
-                className="digital-marketing-page__button digital-marketing-page__button--secondary"
+                className="digital-marketing-page__text-link"
               >
-                Explore Services
-                <span>↓</span>
+                Explore our services <span>↓</span>
               </a>
             </div>
           </div>
+          <div className="digital-marketing-hero__note">
+            <span className="digital-marketing-hero__note-line" />
+            <p>Clear strategy. Smarter campaigns. Measurable progress.</p>
+          </div>
+        </div>
+        <a className="digital-marketing-hero__scroll" href="#digital-marketing-intro">
+          SCROLL TO EXPLORE <span>↓</span>
+        </a>
+      </section>
 
-          <div className="digital-marketing-hero__visual">
-            <div className="digital-marketing-hero__circle">
-              <div className="digital-marketing-hero__circle-inner">
-                <span>MARKETING</span>
-                <strong>GROW</strong>
-                <span>WITH PURPOSE</span>
-              </div>
-            </div>
+      <section id="digital-marketing-intro" className="digital-marketing-intro">
+        <div className="container digital-marketing-intro__grid">
+          <div>
+            <p className="digital-marketing-page__label">MAKE YOUR MARKETING COUNT</p>
+            <h2>Good marketing is not guesswork. It is <span>intentional.</span></h2>
+          </div>
+          <div className="digital-marketing-intro__copy">
+            <p>
+              Your business deserves more than campaigns that simply spend
+              money. It needs a clear plan, thoughtful creative, reliable
+              tracking, and regular insight into what is working.
+            </p>
+            <p>
+              Zidora Growth brings these pieces together to help you make
+              informed decisions and build campaigns around your business goals.
+            </p>
           </div>
         </div>
       </section>
 
-      {/* INTRODUCTION */}
-      <section className="digital-marketing-intro">
-        <div className="container">
-          <div className="digital-marketing-intro__grid">
-            <div>
-              <p className="digital-marketing-page__label">
-                DIGITAL GROWTH
-              </p>
-
-              <h2>
-                Marketing should do more than make your business visible.
-              </h2>
-            </div>
-
-            <div>
-              <p>
-                Your marketing should help the right people discover your
-                business, understand what you offer, trust your brand, and
-                ultimately become customers.
-              </p>
-
-              <p>
-                At Zidora Growth, we combine strategy, advertising, content,
-                funnels, and conversion-focused messaging to create marketing
-                systems designed around your business goals.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* SERVICES */}
-      <section
-        id="digital-marketing-services"
-        className="digital-marketing-services"
-      >
+      <section id="digital-marketing-services" className="digital-marketing-services">
         <div className="container">
           <div className="digital-marketing-services__heading">
             <div>
-              <p className="digital-marketing-page__label">
-                OUR SERVICES
-              </p>
-
-              <h2>
-                Digital marketing built
-                <br />
-                <span>around growth.</span>
-              </h2>
+              <p className="digital-marketing-page__label">WHAT WE DO</p>
+              <h2>Everything your campaigns need to <span>perform.</span></h2>
             </div>
-
             <p>
-              Choose the services you need or combine multiple channels into a
-              complete digital marketing strategy for your business.
+              From choosing the right advertising platforms to understanding
+              results, we help you bring the important parts of digital
+              advertising together.
             </p>
           </div>
 
           <div className="digital-marketing-services__grid">
             {services.map((service) => (
-              <article
-                className="digital-marketing-service-card"
-                key={service.number}
-              >
+              <article className="digital-marketing-service-card" key={service.number}>
                 <span className="digital-marketing-service-card__number">
                   {service.number}
                 </span>
-
                 <div className="digital-marketing-service-card__content">
                   <h3>{service.title}</h3>
-
                   <p>{service.description}</p>
-
-                  <a href={service.link}>
-                    Explore Service
-                    <span>→</span>
-                  </a>
                 </div>
+                <span className="digital-marketing-service-card__arrow" aria-hidden="true">
+                  ↗
+                </span>
               </article>
             ))}
           </div>
         </div>
       </section>
 
-      {/* PROCESS */}
       <section className="digital-marketing-process">
         <div className="container">
           <div className="digital-marketing-process__heading">
-            <p className="digital-marketing-page__label">
-              HOW WE WORK
-            </p>
-
-            <h2>
-              Strategy first.
-              <br />
-              <span>Growth follows.</span>
-            </h2>
+            <p className="digital-marketing-page__label">HOW WE WORK</p>
+            <h2>From first idea to <span>better results.</span></h2>
           </div>
-
           <div className="digital-marketing-process__grid">
-            <div>
+            <article>
               <span>01</span>
               <h3>Understand</h3>
-              <p>
-                We learn about your business, audience, goals, offer, and
-                current marketing challenges.
-              </p>
-            </div>
-
-            <div>
+              <p>We learn about your business, audience, goals, and current challenges.</p>
+            </article>
+            <article>
               <span>02</span>
-              <h3>Strategise</h3>
-              <p>
-                We identify the right channels, campaigns, messaging, and
-                customer journey for your business.
-              </p>
-            </div>
-
-            <div>
+              <h3>Plan</h3>
+              <p>We shape a practical campaign approach around your objectives and budget.</p>
+            </article>
+            <article>
               <span>03</span>
-              <h3>Launch</h3>
-              <p>
-                We put the strategy into action through targeted campaigns,
-                content, funnels, and conversion-focused marketing.
-              </p>
-            </div>
-
-            <div>
+              <h3>Launch & test</h3>
+              <p>We launch campaigns, test creative, and monitor the signals that matter.</p>
+            </article>
+            <article>
               <span>04</span>
-              <h3>Optimise</h3>
-              <p>
-                We monitor performance, identify opportunities, and continuously
-                improve what is working.
-              </p>
-            </div>
+              <h3>Measure & improve</h3>
+              <p>We report on performance and use the findings to guide the next steps.</p>
+            </article>
           </div>
         </div>
       </section>
 
-      {/* CTA */}
       <section className="digital-marketing-cta">
-        <div className="container">
-          <div className="digital-marketing-cta__inner">
-            <div>
-              <p className="digital-marketing-page__label">
-                READY TO GROW?
-              </p>
-
-              <h2>
-                Let&apos;s build a marketing strategy around your business.
-              </h2>
-            </div>
-
-            <a
-              href="/contact"
-              className="digital-marketing-page__button digital-marketing-page__button--primary"
-            >
-              Start a Project
-              <span>→</span>
-            </a>
+        <div className="container digital-marketing-cta__inner">
+          <div>
+            <p className="digital-marketing-page__label">LET&apos;S GET STARTED</p>
+            <h2>Ready to make your marketing work harder?</h2>
+            <p>Tell us what you want to achieve. We&apos;ll help you explore the right next step.</p>
           </div>
+          <a
+            href="/contact"
+            className="digital-marketing-page__button digital-marketing-page__button--primary"
+          >
+            Get in touch <span>↗</span>
+          </a>
         </div>
       </section>
     </main>
