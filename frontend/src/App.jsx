@@ -18,11 +18,13 @@ import ServiceDetailPage from "./pages/Services/ServiceDetailPage";
 const serviceDetailRoutes = [
   // Digital Marketing
   "/services/digital-marketing/google-ads",
-  "/services/digital-marketing/facebook-instagram-ads",
+  "/services/digital-marketing/meta-ads",
   "/services/digital-marketing/tiktok-ads",
-  "/services/digital-marketing/email-marketing",
-  "/services/digital-marketing/funnels-lead-generation",
-  "/services/digital-marketing/copywriting",
+  "/services/digital-marketing/linkedin-ads",
+  "/services/digital-marketing/campaign-management",
+  "/services/digital-marketing/creative-testing",
+  "/services/digital-marketing/performance-reporting",
+  "/services/digital-marketing/conversion-tracking",
 
   // Social Media
   "/services/social-media/management",
