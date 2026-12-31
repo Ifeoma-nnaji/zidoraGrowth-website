@@ -92,6 +92,63 @@ const serviceDetails = {
     ],
   },
 
+  "/services/sales-leads/performance-marketing": {
+    category: "Sales & Leads",
+    title: "Performance Marketing & Paid Media",
+    subtitle: "Make your marketing investment work towards measurable business goals.",
+    description: "Plan and manage performance-focused campaigns across relevant channels, using clear objectives and ongoing optimization to attract prospects and generate business results.",
+    benefits: ["Campaign strategy and channel planning", "Audience and offer alignment", "Budget and campaign optimization", "Performance reviews and next-step recommendations"],
+  },
+  "/services/sales-leads/lead-generation": {
+    category: "Sales & Leads",
+    title: "Lead Generation",
+    subtitle: "Attract the right prospects and turn interest into enquiries.",
+    description: "Build lead-generation campaigns and journeys that help your business reach relevant prospects, capture their details, and create opportunities for your sales process.",
+    benefits: ["Ideal customer and audience definition", "Lead capture strategy", "Offer and lead magnet planning", "Lead quality and volume reviews"],
+  },
+  "/services/sales-leads/email-marketing": {
+    category: "Sales & Leads",
+    title: "Email Marketing",
+    subtitle: "Keep useful conversations going with potential and existing customers.",
+    description: "Use planned email campaigns and follow-ups to nurture leads, share relevant offers, support customer relationships, and encourage the next step.",
+    benefits: ["Email campaign planning", "Audience segmentation", "Promotional and nurture sequences", "Email performance reporting"],
+  },
+  "/services/sales-leads/paid-social": {
+    category: "Sales & Leads",
+    title: "Paid Social Advertising",
+    subtitle: "Reach relevant audiences where they spend time online.",
+    description: "Plan and optimize paid social campaigns to introduce offers, attract prospects, and support lead and sales objectives across social platforms.",
+    benefits: ["Platform and audience planning", "Campaign and creative coordination", "Lead and conversion-focused optimization", "Performance monitoring"],
+  },
+  "/services/sales-leads/conversion-optimization": {
+    category: "Sales & Leads",
+    title: "Conversion Rate Optimization",
+    subtitle: "Help more of your website visitors take the next step.",
+    description: "Review and improve landing pages and customer journeys to reduce friction and make it easier for visitors to enquire, register, or purchase.",
+    benefits: ["Landing page and journey reviews", "Call-to-action improvements", "Form and user-experience recommendations", "Testing and conversion analysis"],
+  },
+  "/services/sales-leads/seo": {
+    category: "Sales & Leads",
+    title: "Search Engine Optimization",
+    subtitle: "Make it easier for customers to find your business through search.",
+    description: "Improve your website's search visibility with practical SEO work focused on relevant topics, useful content, and a stronger website foundation.",
+    benefits: ["Keyword and search intent research", "On-page SEO recommendations", "Content and page optimization", "Search visibility monitoring"],
+  },
+  "/services/sales-leads/sales-funnels": {
+    category: "Sales & Leads",
+    title: "Sales Funnel Development",
+    subtitle: "Create a clearer journey from first interest to customer.",
+    description: "Map and build structured customer journeys that guide prospects through discovery, consideration, enquiry, and purchase.",
+    benefits: ["Customer journey mapping", "Funnel and landing page planning", "Lead nurturing steps", "Funnel performance reviews"],
+  },
+  "/services/sales-leads/analytics-reporting": {
+    category: "Sales & Leads",
+    title: "Marketing Analytics & Reporting",
+    subtitle: "Understand what is driving enquiries and sales.",
+    description: "Bring key marketing measures together in clear reports so you can understand campaign performance, identify opportunities, and make informed decisions.",
+    benefits: ["Marketing KPI planning", "Lead and campaign reporting", "Performance insights", "Actionable recommendations"],
+  },
+
   "/services/social-media/management": {
     category: "Social Media",
     title: "Social Media Management",
@@ -321,6 +378,7 @@ const serviceDetails = {
 const categoryPaths = {
   "Digital Marketing": "/services/digital-marketing",
   "Social Media": "/services/social-media",
+  "Sales & Leads": "/services/sales-leads",
   "Web & Digital Solutions": "/services/web-digital",
   "AI & Automation": "/services/ai-automation",
   "Tech Coaching": "/services/tech-coaching",
