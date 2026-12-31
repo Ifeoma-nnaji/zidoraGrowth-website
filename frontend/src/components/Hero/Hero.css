@@ -102,3 +102,16 @@
   .hero__photo { height: 290px; }
 }
 @media (prefers-reduced-motion: reduce) { .hero__button { transition: none; } }
+
+
+/* Keep the mobile hero clear beneath the navigation. The service-category
+   eyebrow is useful on desktop but unnecessary in the narrow first screen. */
+@media (max-width: 760px) {
+  .hero {
+    padding-top: 38px;
+  }
+
+  .hero__eyebrow {
+    display: none;
+  }
+}
