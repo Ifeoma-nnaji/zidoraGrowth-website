@@ -4,7 +4,6 @@ const { ContactMessage } = require("../models");
 const AppError = require("../errors/AppError");
 const mailService = require("./mailService");
 
-
 const createMessage = async (data) => {
   const {
     first_name,
@@ -25,12 +24,13 @@ const createMessage = async (data) => {
     status: "unread",
   });
 
-  try {
-    await mailService.sendContactMessageEmails(contactMessage);
-  } catch (error) {
-    // Keep the saved enquiry successful even if the email provider is temporarily unavailable.
-    console.error("Contact enquiry email notification failed:", error.message);
-  }
+  // Do not hold the customer's HTTP request open while the email provider responds.
+  // The enquiry is already safely stored in the database at this point.
+  void mailService
+    .sendContactMessageEmails(contactMessage)
+    .catch((error) => {
+      console.error("Contact enquiry email notification failed:", error.message);
+    });
 
   return contactMessage;
 };
@@ -55,9 +55,7 @@ const getMessages = async (options = {}) => {
  * Get one contact message.
  */
 const getMessageById = async (messageId) => {
-  const contactMessage = await ContactMessage.findByPk(
-    messageId
-  );
+  const contactMessage = await ContactMessage.findByPk(messageId);
 
   if (!contactMessage) {
     throw new AppError("Contact message not found", 404);
@@ -70,17 +68,13 @@ const getMessageById = async (messageId) => {
  * Update contact message status.
  */
 const updateMessageStatus = async (messageId, status) => {
-  const contactMessage = await ContactMessage.findByPk(
-    messageId
-  );
+  const contactMessage = await ContactMessage.findByPk(messageId);
 
   if (!contactMessage) {
     throw new AppError("Contact message not found", 404);
   }
 
-  await contactMessage.update({
-    status,
-  });
+  await contactMessage.update({ status });
 
   return contactMessage;
 };
@@ -89,9 +83,7 @@ const updateMessageStatus = async (messageId, status) => {
  * Delete a contact message.
  */
 const deleteMessage = async (messageId) => {
-  const contactMessage = await ContactMessage.findByPk(
-    messageId
-  );
+  const contactMessage = await ContactMessage.findByPk(messageId);
 
   if (!contactMessage) {
     throw new AppError("Contact message not found", 404);
@@ -99,9 +91,7 @@ const deleteMessage = async (messageId) => {
 
   await contactMessage.destroy();
 
-  return {
-    id: messageId,
-  };
+  return { id: messageId };
 };
 
 module.exports = {
