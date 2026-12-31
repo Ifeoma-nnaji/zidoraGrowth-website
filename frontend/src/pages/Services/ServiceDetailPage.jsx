@@ -257,7 +257,7 @@ const serviceDetails = {
   },
 
   "/services/web-digital/website-design": {
-    category: "Web & Digital Solutions",
+    category: "Website Design",
     title: "Website Design",
     subtitle: "Give your business a professional home online.",
     description:
@@ -271,7 +271,7 @@ const serviceDetails = {
   },
 
   "/services/web-digital/website-redesign": {
-    category: "Web & Digital Solutions",
+    category: "Website Design",
     title: "Website Redesign",
     subtitle: "Make your existing website work harder for your business.",
     description:
@@ -285,7 +285,7 @@ const serviceDetails = {
   },
 
   "/services/web-digital/ecommerce": {
-    category: "Web & Digital Solutions",
+    category: "Website Design",
     title: "E-commerce Websites",
     subtitle: "Build an online store designed to make shopping straightforward.",
     description:
@@ -299,7 +299,7 @@ const serviceDetails = {
   },
 
   "/services/web-digital/website-maintenance": {
-    category: "Web & Digital Solutions",
+    category: "Website Design",
     title: "Website Maintenance",
     subtitle: "Keep your website updated, reliable, and ready for visitors.",
     description:
@@ -429,7 +429,7 @@ const categoryPaths = {
   "Digital Marketing": "/services/digital-marketing",
   "Social Media": "/services/social-media",
   "Sales & Leads": "/services/sales-leads",
-  "Web & Digital Solutions": "/services/web-digital",
+  "Website Design": "/services/web-digital",
   "UGC & Ad Creative Production": "/services/ugc-creative",
   "Tech Coaching": "/services/tech-coaching",
 };
