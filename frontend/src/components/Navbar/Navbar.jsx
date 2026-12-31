@@ -8,11 +8,13 @@ const serviceGroups = [
     href: "/services/digital-marketing",
     links: [
       ["Google Ads", "/services/digital-marketing/google-ads"],
-      ["Facebook & Instagram Ads", "/services/digital-marketing/facebook-instagram-ads"],
+      ["Meta Ads", "/services/digital-marketing/meta-ads"],
       ["TikTok Ads", "/services/digital-marketing/tiktok-ads"],
-      ["Email Marketing", "/services/digital-marketing/email-marketing"],
-      ["Funnels & Lead Generation", "/services/digital-marketing/funnels-lead-generation"],
-      ["Copywriting & Ad Writing", "/services/digital-marketing/copywriting"],
+      ["LinkedIn Ads", "/services/digital-marketing/linkedin-ads"],
+      ["Campaign Management", "/services/digital-marketing/campaign-management"],
+      ["Creative Testing", "/services/digital-marketing/creative-testing"],
+      ["Performance Reporting", "/services/digital-marketing/performance-reporting"],
+      ["Conversion Tracking", "/services/digital-marketing/conversion-tracking"],
     ],
   },
   {
