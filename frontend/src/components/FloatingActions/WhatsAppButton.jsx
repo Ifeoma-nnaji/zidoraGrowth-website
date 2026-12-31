@@ -1,7 +1,7 @@
 import "./FloatingActions.css";
 
 const WhatsAppButton = () => {
-  const phoneNumber = "447000000000";
+  const phoneNumber = "447472367012";
 
   const message = encodeURIComponent(
     "Hello Zidora Growth, I would like to enquire about your services."
