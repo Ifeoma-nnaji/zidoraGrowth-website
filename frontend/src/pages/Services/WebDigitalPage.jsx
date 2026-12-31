@@ -39,7 +39,7 @@ const WebDigitalPage = () => {
         <div className="container web-digital-hero__container">
           <div className="web-digital-hero__content">
             <p className="web-digital-hero__label">
-              WEB & DIGITAL
+              WEBSITE DESIGN
             </p>
 
             <h1>
@@ -75,21 +75,11 @@ const WebDigitalPage = () => {
           </div>
 
           <div className="web-digital-hero__visual">
-            <div className="web-digital-hero__circle">
-              <div className="web-digital-hero__browser">
-                <div className="web-digital-hero__browser-bar">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                </div>
-
-                <div className="web-digital-hero__browser-content">
-                  <div></div>
-                  <div></div>
-                  <div></div>
-                </div>
-              </div>
-            </div>
+            <img
+              src="https://static.wixstatic.com/media/f4d120_bfaf455d4dfd4894ba7440090e7a2872~mv2.jpg/v1/fill/w_980%2Ch_735%2Cal_c%2Cq_85%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/010.jpg"
+              alt="Website designer reviewing a polished website displayed on a desktop monitor in a premium creative workspace"
+              loading="eager"
+            />
           </div>
         </div>
       </section>
@@ -100,11 +90,11 @@ const WebDigitalPage = () => {
           <div className="web-digital-intro__grid">
             <div>
               <p className="web-digital-page__label">
-                DIGITAL EXPERIENCE
+                WEBSITE DESIGN
               </p>
 
               <h2>
-                Your website should be working even when you are not.
+                Your website should make a strong first impression.
               </h2>
             </div>
 
@@ -185,9 +175,9 @@ const WebDigitalPage = () => {
             </p>
 
             <h2>
-              Design with purpose.
+              Thoughtful design.
               <br />
-              <span>Build for results.</span>
+              <span>Built for your business.</span>
             </h2>
           </div>
 
