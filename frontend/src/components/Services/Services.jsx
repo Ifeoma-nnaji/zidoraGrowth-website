@@ -4,7 +4,7 @@ const highlights = [
   {
     value: "06",
     label: "Core Service Areas",
-    description: "Focused digital and technology services for growing businesses.",
+    description: "Focused marketing, website, and technology services for growing businesses.",
   },
   {
     value: "360°",
@@ -48,7 +48,7 @@ const serviceColumns = [
     },
     {
       number: "04",
-      title: "Website Design, Development & Management",
+      title: "Website Design",
       description:
         "From planning and building a new website to improving an existing one, we create clear, responsive website experiences that help businesses present themselves professionally and turn visitors into customers.",
       subservices: [
