@@ -126,6 +126,7 @@ const Portfolio = () => {
         </div>
       </div>
 
+      <div className="portfolio__container container">
       <section className="portfolio-experience" aria-labelledby="portfolio-experience-title">
         <div className="portfolio-experience__heading">
           <div>
@@ -149,6 +150,7 @@ const Portfolio = () => {
         </div>
         <p className="portfolio-experience__note">Our project principles and service commitments — not client testimonials.</p>
       </section>
+      </div>
     </section>
   );
 };
