@@ -33,7 +33,7 @@ const projects = [
     title: "Ocean Pyramids Properties & Rentals",
     description:
       "A property website showcasing homes and accommodation, helping people explore property sales, purchases, and rental opportunities.",
-    url: "https://oceanpyramidsproperties.com/",
+    url: "https://www.oceanpyramidproperties.com/",
     actionLabel: "Visit Live Website",
     previewLabel: "OCEAN PYRAMIDS",
     previewTitle: "Find a place to call home.",
