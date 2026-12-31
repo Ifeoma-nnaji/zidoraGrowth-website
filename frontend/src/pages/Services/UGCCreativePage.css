@@ -1,6 +1,6 @@
 .ugc-creative-page { color:#211e1a; background:#fff; }
 .ugc-creative-container { width:min(1280px,88%); margin:0 auto; }
-.ugc-creative-eyebrow { margin:0 0:20px; color:var(--color-primary); font-size:10px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; }
+.ugc-creative-eyebrow { margin:0 0 20px; color:var(--color-primary); font-size:10px; font-weight:800; letter-spacing:.2em; text-transform:uppercase; }
 .ugc-creative-hero { min-height:650px; display:grid; grid-template-columns:.95fr 1.05fr; color:#fff; background:#15130f; }
 .ugc-creative-hero__copy { align-self:center; padding:95px 5vw 95px max(6vw,calc((100vw - 1280px)/2)); }
 .ugc-creative-hero h1 { max-width:700px; margin:0; color:#fff; font-family:var(--font-heading); font-size:clamp(46px,5.2vw,76px); font-weight:750; letter-spacing:-.06em; line-height:1.01; }
