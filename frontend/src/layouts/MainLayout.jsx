@@ -1,11 +1,27 @@
+import { Link, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
 import WhatsAppButton from "../components/FloatingActions/WhatsAppButton";
+import "./MainLayout.css";
 
 const MainLayout = ({ children }) => {
+  const location = useLocation();
+  const showHomeLink = location.pathname !== "/";
+
   return (
     <div className="site">
       <Navbar />
+
+      {showHomeLink && (
+        <div className="home-return">
+          <div className="home-return__inner">
+            <Link to="/" aria-label="Return to Zidora Growth homepage">
+              <span className="home-return__arrow" aria-hidden="true">←</span>
+              <span>Back to Home</span>
+            </Link>
+          </div>
+        </div>
+      )}
 
       <main>{children}</main>
 
