@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 import MainLayout from "./layouts/MainLayout";
 
@@ -9,7 +9,7 @@ import ContactPage from "./pages/Contact/ContactPage";
 import BlogPage from "./pages/Blog/BlogPage";
 
 import DigitalMarketingPage from "./pages/Services/DigitalMarketingPage";
-import SocialMediaPage from "./pages/Services/SocialMediaPage";
+import SalesLeadsPage from "./pages/Services/SalesLeadsPage";
 import WebDigitalPage from "./pages/Services/WebDigitalPage";
 import AIAutomationPage from "./pages/Services/AIAutomationPage";
 import TechCoachingPage from "./pages/Services/TechCoachingPage";
@@ -26,11 +26,15 @@ const serviceDetailRoutes = [
   "/services/digital-marketing/performance-reporting",
   "/services/digital-marketing/conversion-tracking",
 
-  // Social Media
-  "/services/social-media/management",
-  "/services/social-media/content",
-  "/services/social-media/facebook-instagram-ads",
-  "/services/social-media/tiktok-ads",
+  // Sales & Leads
+  "/services/sales-leads/performance-marketing",
+  "/services/sales-leads/lead-generation",
+  "/services/sales-leads/email-marketing",
+  "/services/sales-leads/paid-social",
+  "/services/sales-leads/conversion-optimization",
+  "/services/sales-leads/seo",
+  "/services/sales-leads/sales-funnels",
+  "/services/sales-leads/analytics-reporting",
 
   // Web & Digital Solutions
   "/services/web-digital/website-design",
@@ -67,8 +71,12 @@ const App = () => {
           />
 
           <Route
+            path="/services/sales-leads"
+            element={<SalesLeadsPage />}
+          />
+          <Route
             path="/services/social-media"
-            element={<SocialMediaPage />}
+            element={<Navigate to="/services/sales-leads" replace />}
           />
 
           <Route
