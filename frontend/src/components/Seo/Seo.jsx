@@ -125,7 +125,8 @@ const Seo = () => {
       title: `${titleFromPath(pathname)} | Zidora Growth`,
       description: DEFAULT_DESCRIPTION,
     };
-    const canonicalUrl = `${SITE_URL}${pathname === "/" ? "/" : pathname.replace(/\\/$/, "")}`;
+    const cleanPath = pathname.endsWith("/") ? pathname.slice(0, -1) : pathname;
+    const canonicalUrl = `${SITE_URL}${cleanPath || "/"}`;
 
     document.title = metadata.title;
 
