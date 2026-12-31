@@ -149,6 +149,56 @@ const serviceDetails = {
     benefits: ["Marketing KPI planning", "Lead and campaign reporting", "Performance insights", "Actionable recommendations"],
   },
 
+  "/services/ugc-creative/ugc-video-ads": {
+    category: "UGC & Ad Creative Production",
+    title: "UGC Video Ads",
+    subtitle: "Make your brand feel relatable through creator-style video content.",
+    description: "Create natural, audience-friendly videos that introduce your products or services, demonstrate their value, and support your advertising campaigns.",
+    benefits: ["UGC-style video concepts", "Product and service storytelling", "Campaign-focused scripts and messaging", "Platform-ready video edits"],
+  },
+  "/services/ugc-creative/ai-creative-production": {
+    category: "UGC & Ad Creative Production",
+    title: "AI-Powered Creative Production",
+    subtitle: "Use creative technology thoughtfully to bring more ideas to life.",
+    description: "Use AI-assisted tools as part of a considered creative workflow to explore concepts, develop visual assets, and produce variations while keeping brand quality and human direction at the center.",
+    benefits: ["AI-assisted concept development", "Creative visual asset production", "Campaign creative variations", "Human-led review and refinement"],
+  },
+  "/services/ugc-creative/ad-graphic-design": {
+    category: "UGC & Ad Creative Production",
+    title: "Ad Graphic Design",
+    subtitle: "Give your campaign a clear and compelling visual message.",
+    description: "Design advertising graphics that communicate your offer, reflect your brand, and are prepared for the placements where your audience will see them.",
+    benefits: ["Static ad creative design", "Campaign and promotional graphics", "Platform-specific creative formats", "Brand-consistent visual direction"],
+  },
+  "/services/ugc-creative/product-demo-videos": {
+    category: "UGC & Ad Creative Production",
+    title: "Product Demo Videos",
+    subtitle: "Show people how your product works and why it matters.",
+    description: "Create straightforward product demonstration videos that highlight features, explain benefits, and help customers understand what you offer.",
+    benefits: ["Product demonstration concepts", "Feature and benefit storytelling", "Video editing and captions", "Ad-ready versions"],
+  },
+  "/services/ugc-creative/testimonial-ads": {
+    category: "UGC & Ad Creative Production",
+    title: "Testimonial-Style Ad Creatives",
+    subtitle: "Build confidence with clear, experience-led storytelling.",
+    description: "Develop testimonial-inspired creative formats that communicate customer experiences responsibly and help audiences understand the value of your offer.",
+    benefits: ["Testimonial story structure", "Interview or creator-style concepts", "Editing and visual presentation", "Clear and responsible claims"],
+  },
+  "/services/ugc-creative/short-form-video-ads": {
+    category: "UGC & Ad Creative Production",
+    title: "Short-Form Video Ads",
+    subtitle: "Create concise videos designed for today's social platforms.",
+    description: "Produce vertical video ads for placements such as TikTok, Instagram Reels, and Facebook, with messaging shaped around your audience and campaign objective.",
+    benefits: ["Short-form video concepts", "Hooks and calls to action", "Vertical editing and captions", "Platform-ready exports"],
+  },
+  "/services/ugc-creative/creative-editing": {
+    category: "UGC & Ad Creative Production",
+    title: "Creative Editing & Variations",
+    subtitle: "Adapt strong creative ideas for different placements and audiences.",
+    description: "Edit and adapt campaign assets into useful variations, helping your team test different messages, lengths, formats, and creative approaches.",
+    benefits: ["Video editing and polishing", "Creative resizing and formatting", "Multiple hooks and message variations", "Campaign asset organization"],
+  },
+
   "/services/social-media/management": {
     category: "Social Media",
     title: "Social Media Management",
@@ -380,7 +430,7 @@ const categoryPaths = {
   "Social Media": "/services/social-media",
   "Sales & Leads": "/services/sales-leads",
   "Web & Digital Solutions": "/services/web-digital",
-  "AI & Automation": "/services/ai-automation",
+  "UGC & Ad Creative Production": "/services/ugc-creative",
   "Tech Coaching": "/services/tech-coaching",
 };
 
