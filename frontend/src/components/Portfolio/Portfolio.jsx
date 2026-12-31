@@ -125,6 +125,30 @@ const Portfolio = () => {
           ))}
         </div>
       </div>
+
+      <section className="portfolio-experience" aria-labelledby="portfolio-experience-title">
+        <div className="portfolio-experience__heading">
+          <div>
+            <p className="portfolio__eyebrow">THE EXPERIENCE</p>
+            <h2 id="portfolio-experience-title">Thoughtful work.<span>Built around real goals.</span></h2>
+          </div>
+          <p>Every project starts with understanding what matters to the business and creating a digital experience with a clear purpose.</p>
+        </div>
+
+        <div className="portfolio-experience__grid">
+          {experienceCards.map((card) => (
+            <article className={`portfolio-quote-card portfolio-quote-card--${card.tone}`} key={card.number}>
+              <span className="portfolio-quote-card__mark" aria-hidden="true">“</span>
+              <p className="portfolio-quote-card__text">{card.text}</p>
+              <div className="portfolio-quote-card__footer">
+                <span>{card.label}</span>
+                <strong>{card.title}</strong>
+              </div>
+            </article>
+          ))}
+        </div>
+        <p className="portfolio-experience__note">Our project principles and service commitments — not client testimonials.</p>
+      </section>
     </section>
   );
 };
