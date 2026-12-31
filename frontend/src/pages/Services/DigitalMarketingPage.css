@@ -1,11 +1,11 @@
 .digital-marketing-page {
-  background: #ffffff;
-  color: #10111b;
+  --dm-ink: #111323;
+  --dm-navy: #111426;
+  --dm-gold: #f2bd35;
+  --dm-muted: #6b6d78;
+  color: var(--dm-ink);
+  background: #fff;
 }
-
-/* =========================================
-   SHARED
-========================================= */
 
 .digital-marketing-page .container {
   width: min(1400px, 92%);
@@ -13,679 +13,337 @@
 }
 
 .digital-marketing-page__label {
-  margin: 0 0 18px;
-
-  color: #087f78;
-
-  font-size: 12px;
+  margin: 0 0 20px;
+  color: #9a741b;
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.18em;
+  letter-spacing: .2em;
   text-transform: uppercase;
 }
 
-/* =========================================
-   BUTTONS
-========================================= */
-
 .digital-marketing-page__button {
-  min-height: 52px;
-  padding: 0 24px;
-
+  min-height: 56px;
+  padding: 0 25px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 18px;
-
-  border: 1px solid #087f78;
-
+  gap: 22px;
+  border: 1px solid var(--dm-gold);
+  border-radius: 2px;
   font-size: 13px;
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: none;
-
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
 }
-
-.digital-marketing-page__button span {
-  font-size: 18px;
-  line-height: 1;
-}
-
+.digital-marketing-page__button span { font-size: 19px; }
 .digital-marketing-page__button--primary {
-  color: #ffffff;
-  background: #087f78;
+  color: #171829;
+  background: var(--dm-gold);
 }
-
 .digital-marketing-page__button--primary:hover {
-  background: #066b65;
-  border-color: #066b65;
-
+  color: #171829;
+  background: #ffd15b;
   transform: translateY(-2px);
 }
 
-.digital-marketing-page__button--secondary {
-  color: #087f78;
-  background: #ffffff;
-}
-
-.digital-marketing-page__button--secondary:hover {
-  color: #ffffff;
-  background: #087f78;
-
-  transform: translateY(-2px);
-}
-
-/* =========================================
-   HERO
-========================================= */
-
+/* HERO */
 .digital-marketing-hero {
-  min-height: 680px;
-
+  min-height: min(760px, calc(100svh - 86px));
+  position: relative;
   display: flex;
   align-items: center;
-
-  background:
-    radial-gradient(
-      circle at 82% 50%,
-      rgba(8, 127, 120, 0.08),
-      transparent 32%
-    ),
-    #ffffff;
-
   overflow: hidden;
+  color: #fff;
+  background-color: #111426;
+  background-image: url("https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=2200&q=85");
+  background-position: center 43%;
+  background-size: cover;
 }
-
+.digital-marketing-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(12,14,29,.96) 0%, rgba(15,17,35,.88) 48%, rgba(15,17,35,.38) 100%),
+    linear-gradient(0deg, rgba(12,14,29,.55), transparent 55%);
+}
 .digital-marketing-hero__container {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(430px, 0.8fr);
-  align-items: center;
-  gap: 70px;
+  position: relative;
+  z-index: 1;
+  padding: 105px 0 125px;
 }
-
-.digital-marketing-hero__content {
-  max-width: 700px;
-}
-
+.digital-marketing-hero__content { max-width: 850px; }
 .digital-marketing-hero__label {
-  margin: 0 0 24px;
-
-  color: #087f78;
-
-  font-size: 12px;
+  margin: 0 0 25px;
+  color: var(--dm-gold);
+  font-size: 11px;
   font-weight: 800;
-  letter-spacing: 0.2em;
-  text-transform: uppercase;
+  letter-spacing: .2em;
 }
-
 .digital-marketing-hero h1 {
+  max-width: 900px;
   margin: 0;
-
-  font-size: clamp(52px, 6vw, 86px);
+  color: #fff;
+  font-size: clamp(54px, 7.2vw, 100px);
   font-weight: 800;
-  line-height: 0.98;
-  letter-spacing: -0.055em;
+  line-height: .96;
+  letter-spacing: -.065em;
 }
-
-.digital-marketing-hero h1 span {
-  color: #087f78;
-}
-
+.digital-marketing-hero h1 span { color: var(--dm-gold); }
 .digital-marketing-hero__description {
-  max-width: 600px;
-
-  margin: 32px 0 0;
-
-  color: #626875;
-
+  max-width: 690px;
+  margin: 30px 0 0;
+  color: rgba(255,255,255,.86);
   font-size: 17px;
   line-height: 1.8;
 }
-
 .digital-marketing-hero__actions {
   margin-top: 38px;
-
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.digital-marketing-page__text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+}
+.digital-marketing-page__text-link span { color: var(--dm-gold); font-size: 18px; }
+.digital-marketing-page__text-link:hover { color: var(--dm-gold); }
+.digital-marketing-hero__note {
+  position: absolute;
+  right: 0;
+  bottom: 60px;
   display: flex;
   align-items: center;
   gap: 14px;
+  color: rgba(255,255,255,.78);
 }
-
-/* =========================================
-   HERO VISUAL
-========================================= */
-
-.digital-marketing-hero__visual {
-  min-height: 500px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  position: relative;
-}
-
-.digital-marketing-hero__circle {
-  width: min(470px, 90%);
-  aspect-ratio: 1;
-
-  position: relative;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  border: 1px solid rgba(8, 127, 120, 0.28);
-  border-radius: 50%;
-
-  background:
-    radial-gradient(
-      circle,
-      rgba(8, 127, 120, 0.16) 0%,
-      rgba(8, 127, 120, 0.06) 42%,
-      rgba(8, 127, 120, 0) 70%
-    );
-}
-
-.digital-marketing-hero__circle::before,
-.digital-marketing-hero__circle::after {
-  content: "";
-
+.digital-marketing-hero__note-line { width: 42px; height: 1px; background: var(--dm-gold); }
+.digital-marketing-hero__note p { margin: 0; font-size: 11px; letter-spacing: .04em; }
+.digital-marketing-hero__scroll {
   position: absolute;
-
-  border: 1px solid rgba(8, 127, 120, 0.2);
-  border-radius: 50%;
-}
-
-.digital-marketing-hero__circle::before {
-  width: 76%;
-  height: 76%;
-}
-
-.digital-marketing-hero__circle::after {
-  width: 52%;
-  height: 52%;
-}
-
-.digital-marketing-hero__circle-inner {
-  width: 48%;
-  aspect-ratio: 1;
-
-  position: relative;
   z-index: 2;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-
-  border-radius: 50%;
-
-  background: #087f78;
-
-  color: #ffffff;
-
-  text-align: center;
-
-  box-shadow: 0 30px 70px rgba(8, 127, 120, 0.2);
-}
-
-.digital-marketing-hero__circle-inner span {
+  left: 4%;
+  bottom: 26px;
+  display: inline-flex;
+  gap: 13px;
+  color: rgba(255,255,255,.75);
   font-size: 9px;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-}
-
-.digital-marketing-hero__circle-inner strong {
-  margin: 8px 0;
-
-  font-size: clamp(30px, 4vw, 52px);
   font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.05em;
+  letter-spacing: .16em;
+  text-decoration: none;
 }
+.digital-marketing-hero__scroll span { color: var(--dm-gold); font-size: 15px; }
 
-/* =========================================
-   INTRO
-========================================= */
-
-.digital-marketing-intro {
-  padding: 115px 0;
-
-  background: #f7f9f9;
-}
-
+/* INTRO */
+.digital-marketing-intro { padding: 120px 0; background: #f7f7f8; }
 .digital-marketing-intro__grid {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  grid-template-columns: 1.05fr .8fr;
   gap: 100px;
+  align-items: center;
 }
-
-.digital-marketing-intro h2 {
-  max-width: 650px;
-
+.digital-marketing-intro h2,
+.digital-marketing-services__heading h2,
+.digital-marketing-process__heading h2 {
   margin: 0;
-
-  font-size: clamp(38px, 4vw, 58px);
+  font-size: clamp(39px, 4.8vw, 66px);
   font-weight: 800;
-  line-height: 1.04;
-  letter-spacing: -0.045em;
+  line-height: 1.02;
+  letter-spacing: -.055em;
+}
+.digital-marketing-intro h2 span,
+.digital-marketing-services__heading h2 span { color: #a77c16; }
+.digital-marketing-intro__copy { padding-top: 24px; }
+.digital-marketing-intro__copy p {
+  margin: 0 0 20px;
+  color: var(--dm-muted);
+  font-size: 15px;
+  line-height: 1.9;
 }
 
-.digital-marketing-intro__grid > div:last-child {
-  padding-top: 35px;
-}
-
-.digital-marketing-intro p:not(.digital-marketing-page__label) {
-  margin: 0 0 22px;
-
-  color: #626875;
-
-  font-size: 16px;
-  line-height: 1.85;
-}
-
-/* =========================================
-   SERVICES
-========================================= */
-
-.digital-marketing-services {
-  padding: 125px 0;
-}
-
+/* SERVICES */
+.digital-marketing-services { padding: 125px 0 135px; }
 .digital-marketing-services__heading {
-  margin-bottom: 65px;
-
+  margin-bottom: 62px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.55fr);
-  gap: 80px;
+  grid-template-columns: 1fr .55fr;
+  gap: 75px;
   align-items: end;
 }
-
-.digital-marketing-services__heading h2 {
-  margin: 0;
-
-  font-size: clamp(42px, 4.5vw, 68px);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.05em;
-}
-
-.digital-marketing-services__heading h2 span {
-  color: #087f78;
-}
-
 .digital-marketing-services__heading > p {
-  margin: 0;
-
-  color: #626875;
-
+  margin: 0 0 5px;
+  color: var(--dm-muted);
   font-size: 15px;
-  line-height: 1.8;
+  line-height: 1.85;
 }
-
-/* =========================================
-   SERVICE CARDS
-========================================= */
-
 .digital-marketing-services__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-
-  border-top: 1px solid #dfe4e4;
+  border-top: 1px solid #dedfe3;
 }
-
 .digital-marketing-service-card {
-  min-height: 290px;
-
-  padding: 38px 40px;
-
+  min-height: 235px;
+  padding: 34px 34px 34px 4px;
   display: grid;
-  grid-template-columns: 55px minmax(0, 1fr);
-  gap: 25px;
-
-  border-bottom: 1px solid #dfe4e4;
-
-  transition:
-    background-color 0.25s ease,
-    transform 0.25s ease;
+  grid-template-columns: 38px minmax(0, 1fr) 24px;
+  gap: 18px;
+  border-bottom: 1px solid #dedfe3;
+  transition: background .2s ease, padding .2s ease;
 }
-
 .digital-marketing-service-card:nth-child(odd) {
-  border-right: 1px solid #dfe4e4;
+  border-right: 1px solid #dedfe3;
+  padding-right: 38px;
 }
-
-.digital-marketing-service-card:hover {
-  background: #f7f9f9;
-}
-
+.digital-marketing-service-card:nth-child(even) { padding-left: 38px; }
+.digital-marketing-service-card:hover { background: #faf8f2; }
 .digital-marketing-service-card__number {
-  color: #087f78;
-
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.1em;
+  padding-top: 5px;
+  color: #a77c16;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: .12em;
 }
-
 .digital-marketing-service-card__content h3 {
   margin: 0;
-
   font-size: 25px;
   font-weight: 800;
-  line-height: 1.2;
-  letter-spacing: -0.025em;
+  letter-spacing: -.035em;
 }
-
 .digital-marketing-service-card__content p {
-  max-width: 520px;
-
-  margin: 18px 0 25px;
-
-  color: #68707c;
-
+  max-width: 510px;
+  margin: 15px 0 0;
+  color: var(--dm-muted);
   font-size: 14px;
   line-height: 1.8;
 }
-
-.digital-marketing-service-card__content a {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-
-  color: #10111b;
-
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  text-decoration: none;
-  text-transform: uppercase;
-
-  transition: color 0.2s ease;
+.digital-marketing-service-card__arrow {
+  color: #a77c16;
+  font-size: 20px;
+  transition: transform .2s ease;
 }
+.digital-marketing-service-card:hover .digital-marketing-service-card__arrow { transform: translate(3px,-3px); }
 
-.digital-marketing-service-card__content a span {
-  color: #087f78;
-
-  font-size: 18px;
-
-  transition: transform 0.2s ease;
-}
-
-.digital-marketing-service-card__content a:hover {
-  color: #087f78;
-}
-
-.digital-marketing-service-card__content a:hover span {
-  transform: translateX(5px);
-}
-
-/* =========================================
-   PROCESS
-========================================= */
-
-.digital-marketing-process {
-  padding: 120px 0;
-
-  background: #10111b;
-  color: #ffffff;
-}
-
-.digital-marketing-process__heading {
-  margin-bottom: 70px;
-}
-
-.digital-marketing-process__heading h2 {
-  margin: 0;
-
-  font-size: clamp(42px, 5vw, 70px);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.05em;
-}
-
-.digital-marketing-process__heading h2 span {
-  color: #56b8b0;
-}
-
+/* PROCESS */
+.digital-marketing-process { padding: 115px 0 125px; color: #fff; background: var(--dm-navy); }
+.digital-marketing-process__heading { max-width: 760px; margin-bottom: 68px; }
+.digital-marketing-process__heading .digital-marketing-page__label { color: var(--dm-gold); }
+.digital-marketing-process__heading h2 span { color: var(--dm-gold); }
 .digital-marketing-process__grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0,1fr));
 }
-
-.digital-marketing-process__grid > div {
-  min-height: 250px;
-
-  padding: 0 32px;
-
-  border-left: 1px solid rgba(255, 255, 255, 0.15);
+.digital-marketing-process__grid article {
+  min-height: 205px;
+  padding: 0 28px;
+  border-left: 1px solid rgba(255,255,255,.18);
 }
-
-.digital-marketing-process__grid > div:first-child {
-  padding-left: 0;
-  border-left: 0;
-}
-
-.digital-marketing-process__grid span {
-  color: #56b8b0;
-
+.digital-marketing-process__grid article:first-child { padding-left: 0; border-left: 0; }
+.digital-marketing-process__grid article > span {
+  color: var(--dm-gold);
   font-size: 12px;
   font-weight: 800;
-  letter-spacing: 0.1em;
+  letter-spacing: .12em;
 }
-
-.digital-marketing-process__grid h3 {
-  margin: 28px 0 15px;
-
-  font-size: 23px;
-  font-weight: 700;
-}
-
+.digital-marketing-process__grid h3 { margin: 27px 0 13px; font-size: 21px; }
 .digital-marketing-process__grid p {
   margin: 0;
-
-  color: rgba(255, 255, 255, 0.65);
-
-  font-size: 14px;
-  line-height: 1.8;
+  color: rgba(255,255,255,.67);
+  font-size: 13px;
+  line-height: 1.85;
 }
 
-/* =========================================
-   CTA
-========================================= */
-
-.digital-marketing-cta {
-  padding: 100px 0;
-}
-
+/* CTA */
+.digital-marketing-cta { padding: 100px 0; }
 .digital-marketing-cta__inner {
   min-height: 300px;
   padding: 55px 65px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 50px;
-
-  background: #087f78;
+  gap: 45px;
+  color: #fff;
+  background: var(--dm-navy);
 }
-
-.digital-marketing-cta__inner .digital-marketing-page__label {
-  color: rgba(255, 255, 255, 0.75);
-}
-
+.digital-marketing-cta__inner .digital-marketing-page__label { color: var(--dm-gold); }
 .digital-marketing-cta__inner h2 {
-  max-width: 720px;
-
+  max-width: 700px;
   margin: 0;
-
-  color: #ffffff;
-
-  font-size: clamp(35px, 4vw, 55px);
-  font-weight: 800;
+  color: #fff;
+  font-size: clamp(36px, 4.2vw, 58px);
   line-height: 1.02;
-  letter-spacing: -0.045em;
+  letter-spacing: -.05em;
 }
-
-.digital-marketing-cta__inner
-  .digital-marketing-page__button--primary {
-  flex-shrink: 0;
-
-  color: #087f78;
-  background: #ffffff;
-  border-color: #ffffff;
+.digital-marketing-cta__inner > div > p:last-child {
+  margin: 18px 0 0;
+  color: rgba(255,255,255,.7);
+  font-size: 14px;
+  line-height: 1.7;
 }
+.digital-marketing-cta__inner .digital-marketing-page__button { flex-shrink: 0; }
 
-.digital-marketing-cta__inner
-  .digital-marketing-page__button--primary:hover {
-  color: #ffffff;
-  background: transparent;
-}
-
-/* =========================================
-   TABLET
-========================================= */
-
+/* TABLET */
 @media (max-width: 1000px) {
-  .digital-marketing-hero {
-    min-height: auto;
-    padding: 90px 0;
-  }
-
-  .digital-marketing-hero__container {
-    grid-template-columns: 1fr;
-    gap: 70px;
-  }
-
-  .digital-marketing-hero__content {
-    max-width: 760px;
-  }
-
-  .digital-marketing-hero__visual {
-    min-height: 430px;
-  }
-
-  .digital-marketing-intro__grid {
-    gap: 50px;
-  }
-
-  .digital-marketing-services__heading {
-    gap: 40px;
-  }
-
-  .digital-marketing-process__grid {
-    grid-template-columns: repeat(2, 1fr);
-    row-gap: 60px;
-  }
-
-  .digital-marketing-process__grid > div:nth-child(3) {
-    padding-left: 0;
-    border-left: 0;
-  }
-
-  .digital-marketing-cta__inner {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+  .digital-marketing-hero { min-height: 650px; }
+  .digital-marketing-hero__container { padding: 95px 0 130px; }
+  .digital-marketing-intro__grid { gap: 48px; }
+  .digital-marketing-services__heading { gap: 40px; }
+  .digital-marketing-process__grid { grid-template-columns: repeat(2,1fr); row-gap: 48px; }
+  .digital-marketing-process__grid article:nth-child(3) { padding-left: 0; border-left: 0; }
+  .digital-marketing-cta__inner { align-items: flex-start; flex-direction: column; }
 }
 
-/* =========================================
-   MOBILE
-========================================= */
-
+/* MOBILE */
 @media (max-width: 700px) {
-  .digital-marketing-page .container {
-    width: 90%;
+  .digital-marketing-page .container { width: 90%; }
+  .digital-marketing-hero { min-height: 690px; min-height: min(760px, calc(100svh - 72px)); background-position: 58% center; }
+  .digital-marketing-hero__overlay {
+    background: linear-gradient(90deg, rgba(12,14,29,.94), rgba(15,17,35,.72)),
+      linear-gradient(0deg, rgba(12,14,29,.45), transparent);
   }
-
-  .digital-marketing-hero {
-    padding: 70px 0;
+  .digital-marketing-hero__container { padding: 75px 0 115px; }
+  .digital-marketing-hero h1 { font-size: clamp(48px, 13vw, 70px); }
+  .digital-marketing-hero__description { font-size: 15px; line-height: 1.75; }
+  .digital-marketing-hero__actions { align-items: flex-start; flex-direction: column; gap: 23px; }
+  .digital-marketing-page__button { width: 100%; }
+  .digital-marketing-hero__note { display: none; }
+  .digital-marketing-hero__scroll { bottom: 22px; }
+  .digital-marketing-intro { padding: 82px 0; }
+  .digital-marketing-intro__grid,
+  .digital-marketing-services__heading { grid-template-columns: 1fr; gap: 25px; }
+  .digital-marketing-intro__copy { padding-top: 0; }
+  .digital-marketing-services { padding: 85px 0; }
+  .digital-marketing-services__heading { margin-bottom: 38px; }
+  .digital-marketing-services__grid { grid-template-columns: 1fr; }
+  .digital-marketing-service-card,
+  .digital-marketing-service-card:nth-child(odd),
+  .digital-marketing-service-card:nth-child(even) {
+    min-height: 0;
+    padding: 27px 0;
+    grid-template-columns: 32px minmax(0,1fr) 20px;
+    gap: 12px;
+    border-right: 0;
   }
-
-  .digital-marketing-hero h1 {
-    font-size: clamp(44px, 12vw, 62px);
+  .digital-marketing-service-card__content h3 { font-size: 21px; }
+  .digital-marketing-process { padding: 82px 0; }
+  .digital-marketing-process__heading { margin-bottom: 45px; }
+  .digital-marketing-process__grid { grid-template-columns: 1fr; row-gap: 35px; }
+  .digital-marketing-process__grid article,
+  .digital-marketing-process__grid article:nth-child(3) {
+    min-height: 0;
+    padding: 0 0 0 22px;
+    border-left: 1px solid rgba(255,255,255,.18);
   }
+  .digital-marketing-process__grid h3 { margin-top: 15px; }
+  .digital-marketing-cta { padding: 70px 0; }
+  .digital-marketing-cta__inner { min-height: 0; padding: 38px 26px; gap: 30px; }
+}
 
-  .digital-marketing-hero__description {
-    font-size: 15px;
-  }
-
-  .digital-marketing-hero__actions {
-    align-items: stretch;
-    flex-direction: column;
-  }
-
-  .digital-marketing-page__button {
-    width: 100%;
-  }
-
-  .digital-marketing-hero__visual {
-    min-height: 350px;
-  }
-
-  .digital-marketing-hero__circle {
-    width: min(360px, 90vw);
-  }
-
-  .digital-marketing-intro {
-    padding: 80px 0;
-  }
-
-  .digital-marketing-intro__grid {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .digital-marketing-intro__grid > div:last-child {
-    padding-top: 0;
-  }
-
-  .digital-marketing-services {
-    padding: 85px 0;
-  }
-
-  .digital-marketing-services__heading {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-  .digital-marketing-services__grid {
-    grid-template-columns: 1fr;
-  }
-
-  .digital-marketing-service-card {
-    min-height: auto;
-
-    padding: 30px 0;
-
-    grid-template-columns: 42px minmax(0, 1fr);
-    gap: 15px;
-
-    border-right: 0 !important;
-  }
-
-  .digital-marketing-process {
-    padding: 85px 0;
-  }
-
-  .digital-marketing-process__grid {
-    grid-template-columns: 1fr;
-    row-gap: 45px;
-  }
-
-  .digital-marketing-process__grid > div {
-    min-height: auto;
-
-    padding: 0 0 0 25px !important;
-
-    border-left: 1px solid rgba(255, 255, 255, 0.15) !important;
-  }
-
-  .digital-marketing-cta {
-    padding: 70px 0;
-  }
-
-  .digital-marketing-cta__inner {
-    padding: 40px 28px;
-  }
+@media (prefers-reduced-motion: reduce) {
+  .digital-marketing-page *,
+  .digital-marketing-page *::before,
+  .digital-marketing-page *::after { transition: none !important; }
 }
