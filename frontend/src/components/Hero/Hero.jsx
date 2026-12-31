@@ -24,8 +24,8 @@ const Hero = () => {
           </h1>
           <p className="hero__description">
             Build a stronger online presence, attract the right customers,
-            and turn more visits into enquiries with digital solutions
-            designed around your business goals.
+            and turn more website visitors into qualified leads and paying
+            customers with digital strategies designed around your business goals.
           </p>
           <div className="hero__actions">
             <a href="/contact" className="hero__button hero__button--primary">
