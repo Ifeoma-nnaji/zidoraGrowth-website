@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import "./Hero.css";
 
 const Hero = () => {
@@ -5,8 +6,14 @@ const Hero = () => {
     <section className="hero">
       <div className="hero__container container">
         <div className="hero__content">
-          <p className="hero__eyebrow">
-            DIGITAL MARKETING <span>·</span> WEBSITE DESIGN <span>·</span> UGC <span>·</span> SALES &amp; LEADS
+          <p className="hero__eyebrow" aria-label="Explore our services">
+            <Link to="/services/digital-marketing">DIGITAL MARKETING</Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/services/web-digital">WEBSITE DESIGN</Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/services/ugc-creative">UGC</Link>
+            <span aria-hidden="true">·</span>
+            <Link to="/services/sales-leads">SALES &amp; LEADS</Link>
           </p>
           <h1 className="hero__title">
             We help businesses
