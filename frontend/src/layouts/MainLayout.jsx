@@ -2,6 +2,7 @@ import { Link, useLocation } from "react-router-dom";
 import Navbar from "../components/Navbar/Navbar";
 import Footer from "../components/Footer/Footer";
 import WhatsAppButton from "../components/FloatingActions/WhatsAppButton";
+import Seo from "../components/Seo/Seo";
 import "./MainLayout.css";
 
 const MainLayout = ({ children }) => {
@@ -10,6 +11,7 @@ const MainLayout = ({ children }) => {
 
   return (
     <div className="site">
+      <Seo />
       <Navbar />
 
       {showHomeLink && (
@@ -26,7 +28,6 @@ const MainLayout = ({ children }) => {
       <main>{children}</main>
 
       <Footer />
-
       <WhatsAppButton />
     </div>
   );
