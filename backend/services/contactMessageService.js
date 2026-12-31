@@ -2,6 +2,7 @@
 
 const { ContactMessage } = require("../models");
 const AppError = require("../errors/AppError");
+const mailService = require("./mailService");
 
 
 const createMessage = async (data) => {
@@ -14,7 +15,7 @@ const createMessage = async (data) => {
     message,
   } = data;
 
-  return ContactMessage.create({
+  const contactMessage = await ContactMessage.create({
     first_name: first_name.trim(),
     last_name: last_name.trim(),
     email: email.toLowerCase().trim(),
@@ -23,6 +24,15 @@ const createMessage = async (data) => {
     message: message.trim(),
     status: "unread",
   });
+
+  try {
+    await mailService.sendContactMessageEmails(contactMessage);
+  } catch (error) {
+    // Keep the saved enquiry successful even if the email provider is temporarily unavailable.
+    console.error("Contact enquiry email notification failed:", error.message);
+  }
+
+  return contactMessage;
 };
 
 /**
