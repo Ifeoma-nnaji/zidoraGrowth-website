@@ -18,13 +18,17 @@ const serviceGroups = [
     ],
   },
   {
-    label: "Social Media",
-    href: "/services/social-media",
+    label: "Sales & Leads",
+    href: "/services/sales-leads",
     links: [
-      ["Social Media Management", "/services/social-media/management"],
-      ["Social Media Content", "/services/social-media/content"],
-      ["Facebook & Instagram Ads", "/services/social-media/facebook-instagram-ads"],
-      ["TikTok Ads", "/services/social-media/tiktok-ads"],
+      ["Performance Marketing & Paid Media", "/services/sales-leads/performance-marketing"],
+      ["Lead Generation", "/services/sales-leads/lead-generation"],
+      ["Email Marketing", "/services/sales-leads/email-marketing"],
+      ["Paid Social Advertising", "/services/sales-leads/paid-social"],
+      ["Conversion Rate Optimization", "/services/sales-leads/conversion-optimization"],
+      ["Search Engine Optimization", "/services/sales-leads/seo"],
+      ["Sales Funnel Development", "/services/sales-leads/sales-funnels"],
+      ["Marketing Analytics & Reporting", "/services/sales-leads/analytics-reporting"],
     ],
   },
   {
