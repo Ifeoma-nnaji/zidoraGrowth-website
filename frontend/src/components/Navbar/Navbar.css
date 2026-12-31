@@ -293,3 +293,13 @@
   .navbar__chevron,
   .navbar__menu span { transition: none; }
 }
+
+
+/* On phones, let the header take its natural place in the page flow.
+   This prevents the sticky navigation from sitting over the hero intro. */
+@media (max-width: 900px) {
+  .navbar {
+    position: relative;
+    top: auto;
+  }
+}
