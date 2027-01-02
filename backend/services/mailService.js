@@ -1,34 +1,26 @@
 "use strict";
 
-const nodemailer = require("nodemailer");
+const { Resend } = require("resend");
 
-const getTransporter = () => {
-  const host = process.env.SMTP_HOST || "mail.privateemail.com";
-  const port = Number(process.env.SMTP_PORT) || 587;
-  const secure = port === 465;
+const getResendClient = () => {
+  const apiKey = process.env.RESEND_API_KEY;
 
-  if (!process.env.SMTP_USER || !process.env.SMTP_PASSWORD) {
-    throw new Error("SMTP_USER and SMTP_PASSWORD must be configured");
+  if (!apiKey) {
+    throw new Error("RESEND_API_KEY is not configured");
   }
 
-  return nodemailer.createTransport({
-    host,
-    port,
-    secure,
-    auth: {
-      user: process.env.SMTP_USER,
-      pass: process.env.SMTP_PASSWORD,
-    },
-    ...(port === 587 ? { requireTLS: true } : {}),
-  });
+  return new Resend(apiKey);
 };
 
 const sendContactMessageEmails = async (contact) => {
-  const transporter = getTransporter();
+  const resend = getResendClient();
   const businessEmail =
     process.env.BUSINESS_EMAIL || "info@zidoragrowth.com";
   const fromName = process.env.MAIL_FROM_NAME || "Zidora Growth";
-  const from = { name: fromName, address: process.env.SMTP_USER };
+  // This address uses the sending subdomain verified in Resend.
+  const fromEmail =
+    process.env.RESEND_FROM_EMAIL || "website@send.zidoragrowth.com";
+  const from = `${fromName} <${fromEmail}>`;
 
   const fullName = [contact.first_name, contact.last_name]
     .filter(Boolean)
@@ -46,31 +38,69 @@ const sendContactMessageEmails = async (contact) => {
     contact.message,
   ].join("\n");
 
-  await transporter.sendMail({
-    from,
-    to: businessEmail,
-    replyTo: { name: fullName, address: contact.email },
-    subject: `New website enquiry: ${contact.subject}`,
-    text: adminText,
-  });
+  const messages = [
+    {
+      label: "business notification",
+      payload: {
+        from,
+        to: [businessEmail],
+        replyTo: contact.email,
+        subject: `New website enquiry: ${contact.subject}`,
+        text: adminText,
+      },
+    },
+    {
+      label: "customer acknowledgement",
+      payload: {
+        from,
+        to: [contact.email],
+        replyTo: businessEmail,
+        subject: "We've received your enquiry | Zidora Growth",
+        text: [
+          `Hi ${contact.first_name},`,
+          "",
+          "Thank you for contacting Zidora Growth. We've received your enquiry and a member of our team will review it and get back to you.",
+          "",
+          "For your reference, your enquiry subject is:",
+          contact.subject,
+          "",
+          "Best regards,",
+          "Zidora Growth",
+          businessEmail,
+        ].join("\n"),
+      },
+    },
+  ];
 
-  await transporter.sendMail({
-    from,
-    to: contact.email,
-    subject: "We've received your enquiry | Zidora Growth",
-    text: [
-      `Hi ${contact.first_name},`,
-      "",
-      "Thank you for contacting Zidora Growth. We've received your enquiry and a member of our team will review it and get back to you.",
-      "",
-      "For your reference, your enquiry subject is:",
-      contact.subject,
-      "",
-      "Best regards,",
-      "Zidora Growth",
-      businessEmail,
-    ].join("\n"),
-  });
+  const results = await Promise.allSettled(
+    messages.map(async ({ label, payload }) => {
+      const { data, error } = await resend.emails.send(payload);
+
+      if (error) {
+        throw new Error(`${label}: ${error.message}`);
+      }
+
+      console.info(`Contact enquiry ${label} accepted by Resend:`, data?.id);
+      return data;
+    })
+  );
+
+  const failures = results
+    .map((result, index) => ({ result, label: messages[index].label }))
+    .filter(({ result }) => result.status === "rejected");
+
+  if (failures.length > 0) {
+    failures.forEach(({ result, label }) => {
+      console.error(
+        `Contact enquiry ${label} failed:`,
+        result.reason?.message || "Unknown Resend error"
+      );
+    });
+
+    throw new Error(
+      `${failures.length} of 2 contact enquiry emails failed to send`
+    );
+  }
 };
 
 module.exports = { sendContactMessageEmails };
